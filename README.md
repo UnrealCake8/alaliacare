@@ -1,5 +1,7 @@
 # Al Alia Care • JS Ventures WhatsApp gateway
 
+[Run the gateway, database and relay together on a Mac](MAC.md)
+
 Backend only. Lovable hosts the separate storefront. Its server function submits an order to the gateway, which validates the price and stores an encrypted request in Postgres. A Node process on the JS Ventures computer polls the queue and forwards the request to the pharmacy. Customers pay the pharmacy in cash. No checkout UI or static website is served here.
 
 **Planned origin** https://alaliacare-gateway.jsventures.me

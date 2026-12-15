@@ -10,7 +10,8 @@
     "relay": "node --env-file-if-exists=.env relay/run.js",
     "test": "node --test test/*.test.js",
     "db:setup": "node --env-file-if-exists=.env scripts/setup.js",
-    "sample": "node scripts/sample.js"
+    "sample": "node scripts/sample.js",
+    "mac": "node scripts/mac.js"
   },
   "dependencies": {
     "pg": "8.23.1"
