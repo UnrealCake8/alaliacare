@@ -1,0 +1,3788 @@
+[
+ {
+  "sku": "la-roche-posay-anthelios-uvmune-400-spf50-invisible-fluid-50ml/",
+  "name": "La Roche-Posay Anthelios UVMune 400 SPF50+ Invisible Fluid 50ml",
+  "fils": 14800,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-size-1-50-diapers/",
+  "name": "Pampers Ultimate Comfort Size 1 — 50 Diapers",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/curaprox-cs-5460-ultra-soft-toothbrush/",
+  "name": "Curaprox CS 5460 Ultra Soft Toothbrush",
+  "fils": 3400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-probiotic-10-100-billion-30-capsules/",
+  "name": "NOW Probiotic-10 100 Billion — 30 Capsules",
+  "fils": 30953,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-ultra-cream-200-ml/",
+  "name": "Bioderma Atoderm Ultra Cream — 200 ml",
+  "fils": 11300,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-24-hour-mineral-aluminium-free-deodorant-stick-40ml/",
+  "name": "Vichy 24 Hour Mineral Aluminium Free Deodorant Stick 40ml",
+  "fils": 9000,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-critical-whey-strawberry-milkshake-825-g/",
+  "name": "Applied Nutrition Critical Whey - Strawberry Milkshake, 825 g",
+  "fils": 23500,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-cicaplast-baume-b5-40ml/",
+  "name": "La Roche-Posay Cicaplast Baume B5+ 40ml",
+  "fils": 9000,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/protein-powders/1st-life-100-whey-protein-milk-chocolate-2-24-kg/",
+  "name": "1st Life 100% Whey Protein - Milk Chocolate 2.24 kg",
+  "fils": 29500,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/protein-powders/1st-life-100-whey-protein-strawberry-ice-cream-2-24-kg/",
+  "name": "1st Life 100% Whey Protein - Strawberry Ice Cream 2.24 kg",
+  "fils": 29500,
+  "eligible": true
+ },
+ {
+  "sku": "ashwagandha-60-capsules/",
+  "name": "1st Life Ashwagandha 1000 mg - 60 capsules",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "beauty-fusion-60-capsules/",
+  "name": "1st Life Beauty Fusion - 60 capsules",
+  "fils": 22000,
+  "eligible": true
+ },
+ {
+  "sku": "berberine-combination-with-alpha-lipoic-60-capsules/",
+  "name": "1st Life Berberine + ALA + Chromium - 60 capsules",
+  "fils": 22000,
+  "eligible": true
+ },
+ {
+  "sku": "collagen-men-250-g-25-servings/",
+  "name": "1st Life Collagen+ Men - blue - 250 g / 25 servings",
+  "fils": 22500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamin-d3-k-60-capsules/",
+  "name": "1st Life Liposomal D3 + K2 5,000 IU + 100 mcg – 60 Softgels",
+  "fils": 12900,
+  "eligible": false
+ },
+ {
+  "sku": "vitamin-d3-5000-60-capsules/",
+  "name": "1st Life Liposomal Vitamin D3 5,000 IU – 60 Softgels",
+  "fils": 9500,
+  "eligible": false
+ },
+ {
+  "sku": "vitamin-d3-10000-60-capsules/",
+  "name": "1st Life Liposomal Vitamin D3 10,000 IU – 60 Softgels",
+  "fils": 11500,
+  "eligible": false
+ },
+ {
+  "sku": "magnesium-glycinate-60-capsules-2/",
+  "name": "1st Life Magnesium Glycinate 550 mg - 60 capsules",
+  "fils": 16500,
+  "eligible": true
+ },
+ {
+  "sku": "collagen-250-g-25-servings/",
+  "name": "1st Life Marine Collagen+ for Women - pink - 250 g / 25 servings",
+  "fils": 29500,
+  "eligible": true
+ },
+ {
+  "sku": "pcos-free-90-capsules/",
+  "name": "1st Life PCOS Free – 90 Capsules",
+  "fils": 35000,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/absolute-dry-35-ml/",
+  "name": "Absolute Dry 35 ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/acm-depiwhite-eye-contour-gel/",
+  "name": "ACM Dépiwhite Eye Contour Gel",
+  "fils": 13650,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/acm-depiwhite-m-protective-cream-spf-50-40-ml/",
+  "name": "ACM Dépiwhite M Protective Cream SPF 50+ 40 ml",
+  "fils": 14175,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/acm-sebionex-cleansing-gel-200-ml/",
+  "name": "ACM Sébionex Cleansing Gel 200 ml",
+  "fils": 12600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/acm-sebionex-purifying-cleansing-bar-100-g/",
+  "name": "ACM Sébionex Purifying Cleansing Bar 100 g",
+  "fils": 4961,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/adonis-protein-cookie-dough-white-choc-berry-1-kg/",
+  "name": "Adonis Protein Cookie Dough White Choc Berry 1 kg",
+  "fils": 22500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/after-bite-original-14-ml/",
+  "name": "After Bite Original 14 ml",
+  "fils": 4000,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-sensitive-mouthwash-250-ml/",
+  "name": "AloeDent Sensitive Mouthwash 250 ml",
+  "fils": 3500,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-child-strawberry-50-ml/",
+  "name": "AloeDent Toothpaste Child Strawberry 50 ml",
+  "fils": 2300,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-coconut-oil-100-ml/",
+  "name": "AloeDent Toothpaste Coconut Oil 100 ml",
+  "fils": 3800,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-miswak-100-ml/",
+  "name": "AloeDent Toothpaste Miswak 100 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-pomegranate-100-ml/",
+  "name": "AloeDent Toothpaste Pomegranate 100 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-sensitive-50-ml/",
+  "name": "AloeDent Toothpaste Sensitive 50 ml",
+  "fils": 2300,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-sensitive-100-ml/",
+  "name": "AloeDent Toothpaste Sensitive 100 ml",
+  "fils": 3300,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-spearmint-100-ml/",
+  "name": "AloeDent Toothpaste Spearmint 100 ml",
+  "fils": 3300,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-whitening-50-ml/",
+  "name": "AloeDent Toothpaste Whitening 50 ml",
+  "fils": 2300,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/aloedent-toothpaste-whitening-100-ml/",
+  "name": "AloeDent Toothpaste Whitening 100 ml",
+  "fils": 3200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/alpecin-caffeine-liquid-200-ml/",
+  "name": "Alpecin Caffeine Liquid 200 ml",
+  "fils": 10104,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/alpecin-caffeine-shampoo-c1-250-ml/",
+  "name": "Alpecin Caffeine Shampoo C1 — 250 ml",
+  "fils": 8425,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/alpecin-dandruff-killer-shampoo-250-ml/",
+  "name": "Alpecin Dandruff Killer Shampoo 250 ml",
+  "fils": 8550,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/alpecin-double-effect-caffeine-shampoo-200-ml/",
+  "name": "Alpecin Double Effect Caffeine Shampoo 200 ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/alpecin-grey-attack-shampoo-200-ml/",
+  "name": "Alpecin Grey Attack Caffeine & Colour Shampoo 200 ml",
+  "fils": 12495,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/always-cotton-touch-feel-pink-30-pads/",
+  "name": "Always Breathable Soft Pink 30 Pads",
+  "fils": 1390,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/always-night-heavy-xl-24-pads/",
+  "name": "Always Night Heavy XL — 24 Pads",
+  "fils": 2000,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/always-night-8-pads/",
+  "name": "Always Night Maxi Thick 8 Pads",
+  "fils": 1011,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/always-super-plus-violet-30-pads/",
+  "name": "Always Violet Aloe Vera Maxi Pads 30 Pack",
+  "fils": 2500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/anua-azelaic-acid-10-plus-hyaluron-serum-30-ml/",
+  "name": "Anua Azelaic Acid 10 + Hyaluron Serum 30 ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/anua-zero-cast-moisturizing-finish-sunscreen-spf-50-plus-50-ml/",
+  "name": "Anua Zero-Cast Moisturizing Finish Sunscreen SPF 50+ 50 ml",
+  "fils": 5962,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-abe-energy-can-white-330-ml/",
+  "name": "Applied Nutrition ABE Energy Can - White - 330 ml each",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-bcaa-amino-hydrate-450-g/",
+  "name": "Applied Nutrition BCAA Amino-Hydrate Green Apple 450 g",
+  "fils": 9500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-berberine-1000-mg-60-capsules/",
+  "name": "Applied Nutrition Berberine 1000 mg - 60 capsules",
+  "fils": 17500,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/applied-nutrition-creatine-monohydrate-icy-blue-razz-250-g/",
+  "name": "Applied Nutrition Creatine Monohydrate Icy Blue Razz 250 g",
+  "fils": 11500,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/applied-nutrition-creatine-monohydrate-unflavoured-250-g/",
+  "name": "Applied Nutrition Creatine Monohydrate Unflavoured 250 g",
+  "fils": 9500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-digestive-enzyme-60-capsules/",
+  "name": "Applied Nutrition Digestive Enzyme - 60 capsules",
+  "fils": 15500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-hydration-sticks-tropical-vibes-7-x-8-g/",
+  "name": "Applied Nutrition Hydration+ - Tropical Vibes, 7 x 8 g",
+  "fils": 9500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-marine-collagen-flavoured-300-gm-cherry-apple/",
+  "name": "Applied Nutrition Marine Collagen - Cherry & Apple, 300 g",
+  "fils": 19900,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-milk-thistle-90-capsules/",
+  "name": "Applied Nutrition Milk Thistle - 90 capsules",
+  "fils": 15500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-shilajit-himalayan-90-caps/",
+  "name": "Applied Nutrition Shilajit Himalayan Health - 90 capsules",
+  "fils": 14500,
+  "eligible": true
+ },
+ {
+  "sku": "applied-nutrition-sleep-unwind-recover-300-g-assorted-flavours/",
+  "name": "Applied Nutrition Sleep Unwind & Recover – Black Grape, 300 g",
+  "fils": 25500,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/arencia-nad-plus-booster-shot-30-ml/",
+  "name": "Arencia NAD+ Booster Shot 30 ml",
+  "fils": 4420,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/arencia-vitamin-c-booster-shot-30-ml/",
+  "name": "Arencia Vitamin C Booster Shot 30 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/argivit-classic-30-tablets/",
+  "name": "Argivit Classic 30 Tablets",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/argivit-classic-multivitamin-syrup-150-ml/",
+  "name": "Argivit Classic Multivitamin Syrup 150 ml",
+  "fils": 12075,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/argivit-focus-syrup-150-ml/",
+  "name": "Argivit Focus Syrup 150 ml",
+  "fils": 13650,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-aloe-vera-gel-230-g/",
+  "name": "Banana Boat Aloe Vera After Sun Gel 230 g",
+  "fils": 4410,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-aqua-bright-lotion-spf50-50-ml/",
+  "name": "Banana Boat Aqua Brightening SPF 50+ 50 ml",
+  "fils": 4500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-aqua-daily-moisture-spf50-50-ml/",
+  "name": "Banana Boat Aqua Daily Moisture SPF 50+ 50 ml",
+  "fils": 4500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-tanning-oil-spf4-236-ml/",
+  "name": "Banana Boat Deep Tanning Oil SPF 4, 236 ml",
+  "fils": 5752,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-golden-tanning-oil-spf0-236-ml/",
+  "name": "Banana Boat Golden Tanning Oil SPF 0, 236 ml",
+  "fils": 6230,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-tanning-gel-spf15-236-ml/",
+  "name": "Banana Boat Protective Tanning Gel SPF 15 236 ml",
+  "fils": 5675,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-sport-sun-lotion-spf30-90-ml/",
+  "name": "Banana Boat Sport Ultra Sunscreen Lotion SPF 30 90 ml",
+  "fils": 4050,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-sport-ultra-lotion-spf50-90-ml/",
+  "name": "Banana Boat Sport Ultra Sunscreen Lotion SPF 50+ 90 ml",
+  "fils": 4505,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-tanning-oil-spf2-236-ml/",
+  "name": "Banana Boat Tanning Oil SPF2 — 236 ml",
+  "fils": 4200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-tanning-oil-spf8-236-ml/",
+  "name": "Banana Boat Tanning Oil SPF8 — 236 ml",
+  "fils": 4500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/banana-boat-ultra-protect-face-sun-lotion-spf50-60-ml/",
+  "name": "Banana Boat Ultra Protect Faces SPF 50 Lotion 60 ml",
+  "fils": 2835,
+  "eligible": true
+ },
+ {
+  "sku": "basix-pure-creatine-unflavoured-500-g/",
+  "name": "Basix Pure Creatine - Unflavoured, 500 g",
+  "fils": 17500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-blonde-dry-shampoo-200-ml/",
+  "name": "Batiste Blonde Dry Shampoo 200 ml",
+  "fils": 3990,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-brunette-dry-shampoo-200-ml/",
+  "name": "Batiste Brunette Dry Shampoo 200 ml",
+  "fils": 3990,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-cherry-dry-shampoo-200-ml/",
+  "name": "Batiste Cherry Dry Shampoo 200 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-damage-control-dry-shampoo-200-ml/",
+  "name": "Batiste Damage Control Dry Shampoo 200 ml",
+  "fils": 3990,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-dark-hair-dry-shampoo-200-ml/",
+  "name": "Batiste Dark Hair Dry Shampoo 200 ml",
+  "fils": 3990,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-de-frizz-dry-shampoo-200-ml/",
+  "name": "Batiste De-Frizz Dry Shampoo 200 ml",
+  "fils": 3990,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-floral-dry-shampoo-200-ml/",
+  "name": "Batiste Floral Dry Shampoo 200 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-fresh-dry-shampoo-200-ml/",
+  "name": "Batiste Fresh Dry Shampoo 200 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-hydrate-dry-shampoo-200-ml/",
+  "name": "Batiste Hydrate Dry Shampoo 200 ml",
+  "fils": 3990,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-oriental-dry-shampoo-200-ml/",
+  "name": "Batiste Oriental Dry Shampoo 200 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-original-dry-shampoo-200-ml/",
+  "name": "Batiste Original Dry Shampoo 200 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/batiste-tropical-dry-shampoo-200-ml/",
+  "name": "Batiste Tropical Dry Shampoo 200 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-3-in-1-micellar-cleansing-water-100-ml/",
+  "name": "Beesline 3-in-1 Micellar Cleansing Water 100 ml",
+  "fils": 2310,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-4-in-1-whitening-cleanser-150-ml/",
+  "name": "Beesline 4-in-1 Whitening Cleanser 150 ml",
+  "fils": 7245,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-after-sun-cooling-lotion-200-ml/",
+  "name": "Beesline After Sun Cooling Lotion 200 ml",
+  "fils": 4200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-white-roll-deo-arabian-oud-1-1/",
+  "name": "Beesline Arabian Oud Roll-On Deodorant 2 x 50 ml",
+  "fils": 5800,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-beauty-pearl-roll-on-48h-50-ml/",
+  "name": "Beesline Beauty Pearl Roll-On Deodorant 48h 50 ml",
+  "fils": 6090,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-cool-breeze-roll-on-48h-50-ml/",
+  "name": "Beesline Cool Breeze Roll-On Deodorant 48h 50 ml",
+  "fils": 5800,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-coolips-lip-care-spf-15/",
+  "name": "Beesline Coolips Lip Care SPF 15",
+  "fils": 1260,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-cotton-candy-roll-on-50-ml/",
+  "name": "Beesline Cotton Candy Roll-On Deodorant 48h 50 ml",
+  "fils": 6090,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-daily-use-fragrance-free-shampoo-150-ml/",
+  "name": "Beesline Daily Use Fragrance-Free Shampoo 150 ml",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-facial-purifying-soap-85-g/",
+  "name": "Beesline Facial Purifying Soap 85 g",
+  "fils": 3045,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-facial-super-moisture-mask-25-ml/",
+  "name": "Beesline Facial Super Moisture Mask 25 ml",
+  "fils": 1000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-feet-and-heel-repair-cream-150-ml/",
+  "name": "Beesline Feet & Heel Repair Cream 150 ml",
+  "fils": 6090,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/beesline-feminine-hygienic-wash-200-ml/",
+  "name": "Beesline Feminine Hygienic Wash 200 ml",
+  "fils": 5250,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/beesline-instant-bright-5-in-1-cleanser-150-ml/",
+  "name": "Beesline Instant Bright 5-in-1 Cleanser 150 ml",
+  "fils": 9608,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/bens-100-insect-repellent-spray-37-ml/",
+  "name": "Ben’s 100 Insect Repellent Spray 37 ml",
+  "fils": 4325,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/betadine-fresh-and-active-intimate-wash-50-ml/",
+  "name": "Betadine Fresh & Active Intimate Wash 50 ml",
+  "fils": 2783,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/betadine-fresh-and-active-intimate-wash-250-ml/",
+  "name": "Betadine Fresh & Active Intimate Wash 250 ml",
+  "fils": 7875,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/betadine-gentle-protection-intimate-wash-250-ml/",
+  "name": "Betadine Gentle Protection Intimate Wash 250 ml",
+  "fils": 7875,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bigen-mens-beard-colour-b101-natural-black/",
+  "name": "Bigen Men’s Beard Colour B101 Natural Black",
+  "fils": 6240,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bigen-mens-beard-colour-b102-brown-black/",
+  "name": "Bigen Men’s Beard Colour B102 Brown Black",
+  "fils": 5550,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bigen-mens-beard-colour-b103-dark-brown/",
+  "name": "Bigen Men’s Beard Colour B103 Dark Brown",
+  "fils": 5550,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-25-ml/",
+  "name": "Bio Oil 25 ml",
+  "fils": 2426,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/bio-oil-dry-skin-gel-50-ml/",
+  "name": "Bio-Oil Dry Skin Gel 50 ml",
+  "fils": 2993,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-skincare-oil-60-ml/",
+  "name": "Bio-Oil Skincare Oil 60 ml",
+  "fils": 4725,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-125-ml/",
+  "name": "Bio-Oil Skincare Oil 125 ml",
+  "fils": 7875,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-200-ml/",
+  "name": "Bio-Oil Skincare Oil 200 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-skincare-oil-natural-25-ml/",
+  "name": "Bio-Oil Skincare Oil Natural 25 ml",
+  "fils": 2465,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-skincare-oil-natural-60-ml/",
+  "name": "Bio-Oil Skincare Oil Natural 60 ml",
+  "fils": 5670,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bio-oil-skincare-oil-natural-125-ml/",
+  "name": "Bio-Oil Skincare Oil Natural 125 ml",
+  "fils": 9450,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-intensive-baume-500-ml/",
+  "name": "Bioderma Atoderm Intensive Baume — 500 ml",
+  "fils": 9000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-intensive-eye-100-ml/",
+  "name": "Bioderma Atoderm Intensive Eye — 100 ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-intensive-gel-moussant-500-ml/",
+  "name": "Bioderma Atoderm Intensive Gel Moussant — 500 ml",
+  "fils": 12900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-levres-lip-balm-15-ml/",
+  "name": "Bioderma Atoderm Lèvres Lip Balm — 15 ml",
+  "fils": 6600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-shower-gel-100-ml/",
+  "name": "Bioderma Atoderm Shower Gel — 100 ml",
+  "fils": 3780,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-shower-gel-200-ml/",
+  "name": "Bioderma Atoderm Shower Gel — 200 ml",
+  "fils": 6300,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-shower-gel-500-ml/",
+  "name": "Bioderma Atoderm Shower Gel — 500 ml",
+  "fils": 9400,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/bioderma-atoderm-shower-gel-1-l/",
+  "name": "Bioderma Atoderm Shower Gel 1 L",
+  "fils": 13545,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-atoderm-shower-oil-1-l/",
+  "name": "Bioderma Atoderm Shower Oil — 1 L",
+  "fils": 12900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-photoderm-aquafluide-natural-spf50-40-ml-1-1-offer-pack/",
+  "name": "Bioderma Photoderm Aquafluide Invisible SPF50+ — 2 × 40 ml Offer Pack",
+  "fils": 14600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-photoderm-max-cream-spf50-40-ml/",
+  "name": "Bioderma Photoderm Max Cream SPF50+ — 40 ml",
+  "fils": 15600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-photoderm-max-fluid-spf100-claire-light-40-ml/",
+  "name": "Bioderma Photoderm Max Fluid SPF100 Claire Light — 40 ml",
+  "fils": 15600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-photoderm-max-fluid-spf100-invisible-40-ml/",
+  "name": "Bioderma Photoderm Max Fluid SPF100 Invisible — 40 ml",
+  "fils": 15600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sebium-gel-moussant-200-ml/",
+  "name": "Bioderma Sébium Gel Moussant — 200 ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sebium-gel-moussant-500-ml/",
+  "name": "Bioderma Sébium Gel Moussant — 500 ml",
+  "fils": 17900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sensibio-gel-moussant-200-ml/",
+  "name": "Bioderma Sensibio Gel Moussant — 200 ml",
+  "fils": 11500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sensibio-gel-moussant-500-ml/",
+  "name": "Bioderma Sensibio Gel Moussant — 500 ml",
+  "fils": 18200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sensibio-h2o-100-ml/",
+  "name": "Bioderma Sensibio H2O — 100 ml",
+  "fils": 4600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sensibio-h2o-micellar-wipes-25-pack/",
+  "name": "Bioderma Sensibio H2O Micellar Wipes 25 Pack",
+  "fils": 7245,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sensibio-h2o-with-pump-500-ml/",
+  "name": "Bioderma Sensibio H2O with Pump — 500 ml",
+  "fils": 12900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/bioderma-sensibio-h2o-with-pump-850-ml/",
+  "name": "Bioderma Sensibio H2O with Pump — 850 ml",
+  "fils": 14900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/biogaia-probiotic-drops-5-ml/",
+  "name": "BioGaia Probiotic Drops 5 ml",
+  "fils": 17525,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/biolectra-300-mg-direct-stick-20-pack/",
+  "name": "Biolectra 300 mg Direct Stick 20 Pack",
+  "fils": 4900,
+  "eligible": false
+ },
+ {
+  "sku": "vitamins-minerals/range/biolectra-magnesium-ultra-400-mg-capsules-20-pack/",
+  "name": "Biolectra Magnesium Ultra 400 mg Capsules 20 Pack",
+  "fils": 4900,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/breath-way-nasal-strips-large-10-pack/",
+  "name": "Breath Way Nasal Strips Large 10 Pack",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/breath-way-nasal-strips-small-10-pack/",
+  "name": "Breath Way Nasal Strips Small 10 Pack",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/canderel-original-100-tablets/",
+  "name": "Canderel Original — 100 Tablets",
+  "fils": 1800,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/canderel-original-300-60-tablets/",
+  "name": "Canderel Original — 300+60 Tablets",
+  "fils": 4150,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/cellucor-c4-original-watermelon-30-servings/",
+  "name": "Cellucor C4 Original Watermelon 30 Servings",
+  "fils": 9500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/cenergy-vitamin-c-zinc-d3-20-effervescent-tablets/",
+  "name": "Cenergy Vitamin C, Zinc & D3 — 20 Effervescent Tablets",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/centrum-men-100-tablets/",
+  "name": "Centrum Men — 100 Tablets",
+  "fils": 17619,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/centrum-men-multivitamin-30-tablets/",
+  "name": "Centrum Men Multivitamin 30 Tablets",
+  "fils": 8085,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/centrum-silver-adults-50-100-tablets/",
+  "name": "Centrum Silver Adults 50+ — 100 Tablets",
+  "fils": 16667,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/centrum-silver-adults-50-plus-multivitamin-30-tablets/",
+  "name": "Centrum Silver Adults 50+ Multivitamin 30 Tablets",
+  "fils": 6900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/centrum-women-100-tablets/",
+  "name": "Centrum Women — 100 Tablets",
+  "fils": 19700,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-am-facial-moisturising-lotion-spf-30-52-ml/",
+  "name": "CeraVe AM Facial Moisturising Lotion SPF 30 52 ml",
+  "fils": 8760,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-am-facial-moisturising-lotion-spf-50-52-ml/",
+  "name": "CeraVe AM Facial Moisturising Lotion SPF 50 52 ml",
+  "fils": 8760,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-foaming-cleanser-473-ml/",
+  "name": "CeraVe Foaming Cleanser 473 ml",
+  "fils": 10572,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-hydrating-cleanser-236-ml/",
+  "name": "CeraVe Hydrating Cleanser 236 ml",
+  "fils": 4812,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-moisturising-cream-50-ml/",
+  "name": "CeraVe Moisturising Cream 50 ml",
+  "fils": 3238,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-moisturising-cream-454-g/",
+  "name": "CeraVe Moisturising Cream 454 g",
+  "fils": 12801,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-sa-renewing-foot-cream-88-ml/",
+  "name": "CeraVe SA Renewing Foot Cream 88 ml",
+  "fils": 6600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cerave-sa-smoothing-cleanser-473-ml/",
+  "name": "CeraVe SA Smoothing Cleanser 473 ml",
+  "fils": 11390,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cetaphil-antibacterial-bar-127-g/",
+  "name": "Cetaphil Antibacterial Gentle Cleansing Bar 127 g",
+  "fils": 4400,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/cetaphil-baby-calendula-daily-lotion-400-ml/",
+  "name": "Cetaphil Baby Calendula Daily Lotion 400 ml",
+  "fils": 7900,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/cetaphil-baby-calendula-wash-shampoo-400-ml/",
+  "name": "Cetaphil Baby Calendula Wash Shampoo 400 ml",
+  "fils": 7900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cetaphil-gentle-skin-cleanser-118-ml/",
+  "name": "Cetaphil Gentle Skin Cleanser 118 ml",
+  "fils": 6100,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cetaphil-moisturizing-cream-100-g/",
+  "name": "Cetaphil Moisturizing Cream 100 g",
+  "fils": 9800,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cetaphil-moisturizing-cream-250-g/",
+  "name": "Cetaphil Moisturizing Cream 250 g",
+  "fils": 15100,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/cetaphil-moisturizing-cream-453-g/",
+  "name": "Cetaphil Moisturizing Cream 453 g",
+  "fils": 24150,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/chubs-baby-sensiti-wipes-20-pack/",
+  "name": "Chubs Baby Sensiti Wipes — 20 Pack",
+  "fils": 750,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/chubs-baby-sensiti-wipes-40-pack/",
+  "name": "Chubs Baby Sensiti Wipes 40 Pack",
+  "fils": 1100,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/chubs-water-wet-wipes-20-pack/",
+  "name": "Chubs Water Wet Wipes 20 Pack",
+  "fils": 700,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/chubs-water-wet-wipes-40-pack/",
+  "name": "Chubs Water Wet Wipes 40 Pack",
+  "fils": 1285,
+  "eligible": true
+ },
+ {
+  "sku": "health-devices/clearblue-plus-pregnancy-test-1-single/",
+  "name": "Clearblue Plus Pregnancy Test 1 Single",
+  "fils": 4950,
+  "eligible": false
+ },
+ {
+  "sku": "oral-care/colgate-optic-white-mouthwash-500-ml/",
+  "name": "Colgate Optic White Mouthwash 500 ml",
+  "fils": 4620,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/corega-3-minute-daily-denture-cleanser-36-tablets/",
+  "name": "Corega 3 Minute Daily Denture Cleanser 36 Tablets",
+  "fils": 3928,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/corega-ultra-denture-fixative-cream-40-g/",
+  "name": "Corega Ultra Denture Fixative Cream 40 g",
+  "fils": 4139,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/cosrx-salicylic-acid-daily-gentle-cleanser-150-ml/",
+  "name": "COSRX Salicylic Acid Daily Gentle Cleanser 150 ml",
+  "fils": 6195,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/curaprox-cs-1560-soft-toothbrush/",
+  "name": "Curaprox CS 1560 Soft Toothbrush",
+  "fils": 3333,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/curaprox-cs-3960-super-soft-toothbrush/",
+  "name": "Curaprox CS 3960 Super Soft Toothbrush",
+  "fils": 3258,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/curaprox-kids-toothbrush-412-years/",
+  "name": "Curaprox Kids Toothbrush — 4–12 Years",
+  "fils": 3300,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/curasept-ads-020-soothing-oral-rinse-200-ml/",
+  "name": "Curasept ADS 020 Soothing Oral Rinse 200 ml",
+  "fils": 5800,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/depurdent-toothpaste-75-ml/",
+  "name": "Depurdent Toothpaste — 75 ml",
+  "fils": 4400,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/derma-angel-acne-patch-plus-with-salicylic-acid-day-12-pack/",
+  "name": "Derma Angel Acne Patch Plus with Salicylic Acid Day 12 Pack",
+  "fils": 4725,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/derma-angel-clearing-spot-patch-12-pack/",
+  "name": "Derma Angel Clearing Spot Patch 12 Pack",
+  "fils": 2520,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/derma-angel-stylish-beauty-patches-12-pack/",
+  "name": "Derma Angel Stylish Beauty Patches 12 Pack",
+  "fils": 2520,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/dettol-original-antibacterial-skin-wipes-10-pack/",
+  "name": "Dettol Original Antibacterial Skin Wipes 10 Pack",
+  "fils": 700,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/dettol-original-hand-sanitizer-200-ml/",
+  "name": "Dettol Original Hand Sanitizer 200 ml",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/dettol-original-instant-hand-sanitizer-50-ml/",
+  "name": "Dettol Original Instant Hand Sanitizer 50 ml",
+  "fils": 700,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/dettol-original-skin-and-surface-wipes-40-pack/",
+  "name": "Dettol Original Skin and Surface Wipes 40 Pack",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/durex-extended-pleasure-3-pack-condom/",
+  "name": "Durex Extended Pleasure 3 Pack Condom",
+  "fils": 4350,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/durex-mutual-pleasure-3-pack-condom/",
+  "name": "Durex Mutual Pleasure 3 Pack Condom",
+  "fils": 3600,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/durex-real-feel-3-pack-condom/",
+  "name": "Durex Real Feel 3 Pack Condom",
+  "fils": 3600,
+  "eligible": false
+ },
+ {
+  "sku": "dymatize-iso100-hydrolyzed-gourmet-chocolate-5-lb/",
+  "name": "Dymatize ISO100 Hydrolyzed - Gourmet Chocolate, 5 lb / 71 servings",
+  "fils": 75000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/enliven-acetone-free-nail-polish-remover-250-ml/",
+  "name": "Enliven Acetone-Free Nail Polish Remover — 250 ml",
+  "fils": 4550,
+  "eligible": false
+ },
+ {
+  "sku": "oral-care/euthymol-original-mouthwash-500-ml/",
+  "name": "Euthymol Original Mouthwash 500 ml",
+  "fils": 3000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/fade-out-advanced-whitening-night-cream-50-ml/",
+  "name": "Fade Out Advanced Brightening Night Cream 50 ml",
+  "fils": 3525,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/fade-out-advanced-whitening-day-cream-50-ml/",
+  "name": "Fade Out Advanced Whitening Day Cream SPF 20 50 ml",
+  "fils": 4521,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/fade-out-anti-wrinkle-whitening-day-cream-50-ml/",
+  "name": "Fade Out Anti-Wrinkle Whitening Day Cream — 50 ml",
+  "fils": 5775,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/fade-out-anti-wrinkle-whitening-night-cream-50-ml/",
+  "name": "Fade Out Anti-Wrinkle Whitening Night Cream — 50 ml",
+  "fils": 4830,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/fade-out-eye-defence-cream-15-ml/",
+  "name": "Fade Out Eye Defence Cream SPF 20 15 ml",
+  "fils": 3544,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/fade-out-original-whitening-moisturiser-50-ml/",
+  "name": "Fade Out Original Brightening Moisturiser 50 ml",
+  "fils": 3690,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/fade-out-pure-glow-whitening-night-cream-50-ml/",
+  "name": "Fade Out Pure Glow Night Cream 50 ml",
+  "fils": 3960,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/femfresh-active-wash-12h-freshness-250-ml/",
+  "name": "Femfresh Active Fresh Wash 250 ml",
+  "fils": 3100,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/femfresh-daily-wash-250-ml/",
+  "name": "Femfresh Daily Intimate Wash 250 ml",
+  "fils": 2730,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/femfresh-daily-wipes-25-pack/",
+  "name": "Femfresh Daily Intimate Wipes 25 Pack",
+  "fils": 2500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/femfresh-ultimate-care-active-fresh-deodorant-125-ml/",
+  "name": "Femfresh Ultimate Care Active Fresh Deodorant 125 ml",
+  "fils": 2625,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/flexitol-foot-odour-powder-spray-210-ml/",
+  "name": "Flexitol Foot Odour Powder Spray — 210 ml",
+  "fils": 6000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/flexitol-hand-balm-56-g/",
+  "name": "Flexitol Hand Balm 56 g",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/flexitol-lip-balm-berry-10-g/",
+  "name": "Flexitol Lip Balm Berry — 10 g",
+  "fils": 2900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/flexitol-lip-balm-papaya-10-g/",
+  "name": "Flexitol Lip Balm Papaya — 10 g",
+  "fils": 2900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-1-black/",
+  "name": "Garnier Color Naturals Hair Color 1 Black",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-4-brown/",
+  "name": "Garnier Color Naturals Hair Color 4 Brown",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-4-6-burgundy/",
+  "name": "Garnier Color Naturals Hair Color 4.6 Burgundy",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-5-light-brown/",
+  "name": "Garnier Color Naturals Hair Color 5 Light Brown",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-5-3-light-golden-brown/",
+  "name": "Garnier Color Naturals Hair Color 5.3 Light Golden Brown",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-6-dark-blonde/",
+  "name": "Garnier Color Naturals Hair Color 6 Dark Blonde",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/garnier-color-naturals-hair-color-8-1-light-ash-blonde/",
+  "name": "Garnier Color Naturals Hair Color 8.1 Light Ash Blonde",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-mach3-razor-2up/",
+  "name": "Gillette Mach3 Razor 2UP",
+  "fils": 4500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-mach3-turbo-razor/",
+  "name": "Gillette Mach3 Turbo Razor",
+  "fils": 3200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-venus-breeze-refill-cartridges-4-pack/",
+  "name": "Gillette Venus Breeze Refill Cartridges 4 Pack",
+  "fils": 6300,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-venus-comfortglide-breeze-razor/",
+  "name": "Gillette Venus Comfortglide Breeze Razor",
+  "fils": 4300,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-venus-comfortglide-spa-breeze-refills-4-pack/",
+  "name": "Gillette Venus Comfortglide Spa Breeze Refills 4 Pack",
+  "fils": 6600,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-venus-smooth-razor/",
+  "name": "Gillette Venus Smooth Razor",
+  "fils": 4200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-venus-smooth-refill-cartridges-4-pack/",
+  "name": "Gillette Venus Smooth Refill Cartridges 4 Pack",
+  "fils": 4700,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/gillette-venus-smooth-sensitive-razor/",
+  "name": "Gillette Venus Smooth Sensitive Razor",
+  "fils": 4700,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/glovit-multivitamins-and-minerals-30-capsules/",
+  "name": "Glovit Multivitamins and Minerals 30 Capsules",
+  "fils": 5198,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/green-cross-isopropyl-alcohol-70-250-ml/",
+  "name": "Green Cross Isopropyl Alcohol 70% 250 ml",
+  "fils": 1100,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/green-cross-isopropyl-alcohol-70-500-ml/",
+  "name": "Green Cross Isopropyl Alcohol 70% 500 ml",
+  "fils": 1900,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-access-floss-50-uses/",
+  "name": "GUM Access Floss 50 Uses",
+  "fils": 5007,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-activital-toothbrush-medium/",
+  "name": "GUM ActiVital Medium Toothbrush",
+  "fils": 1850,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-activital-mouthrinse-300-ml/",
+  "name": "GUM ActiVital Mouthrinse 300 ml",
+  "fils": 4007,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-activital-toothbrush-soft/",
+  "name": "GUM ActiVital Soft Toothbrush",
+  "fils": 2001,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-baby-toothbrush-02-years/",
+  "name": "GUM Baby Toothbrush 0–2 Years",
+  "fils": 1431,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-butlerweave-waxed-mint-floss-55-m/",
+  "name": "GUM ButlerWeave Mint Waxed Floss 55 m",
+  "fils": 1380,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-butlerweave-waxed-floss-55-m/",
+  "name": "GUM ButlerWeave Waxed Floss 55 m",
+  "fils": 1380,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-easy-floss-30-m/",
+  "name": "GUM Easy Floss 30 m",
+  "fils": 3045,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-expanding-waxed-floss-30-m/",
+  "name": "GUM Expanding Waxed Floss 30 m",
+  "fils": 1908,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-monster-timer-light-toothbrush/",
+  "name": "GUM Junior Monster Light-Up Timer Toothbrush 6+",
+  "fils": 2350,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-junior-toothpaste-6-years-50-ml/",
+  "name": "GUM Junior Toothpaste 6+ 50 ml",
+  "fils": 2002,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-kids-toothbrush-2-years/",
+  "name": "GUM Kids Soft Toothbrush 2+",
+  "fils": 1549,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-kids-toothpaste-3-years-50-ml/",
+  "name": "GUM Kids Toothpaste 3+ 50 ml",
+  "fils": 2002,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-original-white-toothbrush-medium/",
+  "name": "GUM Original White Medium Toothbrush",
+  "fils": 2100,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-original-white-toothbrush-soft/",
+  "name": "GUM Original White Soft Toothbrush",
+  "fils": 2160,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-original-white-toothpaste-75-ml/",
+  "name": "GUM Original White Toothpaste — 75 ml",
+  "fils": 2835,
+  "eligible": false
+ },
+ {
+  "sku": "oral-care/gum-original-white-floss-30-m/",
+  "name": "GUM Original White Waxed Floss 30 m",
+  "fils": 1908,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-ortho-mouthrinse-300-ml/",
+  "name": "GUM Ortho Mouthrinse 300 ml",
+  "fils": 4386,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-ortho-orthodontic-wax-723/",
+  "name": "GUM Ortho Orthodontic Wax 723",
+  "fils": 1576,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-ortho-toothbrush-soft/",
+  "name": "GUM Ortho Soft Toothbrush",
+  "fils": 985,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-ortho-travel-toothbrush-soft/",
+  "name": "GUM Orthodontic Travel Toothbrush Soft",
+  "fils": 1440,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-sensivital-toothpaste-75-ml/",
+  "name": "GUM SensiVital+ Toothpaste — 75 ml",
+  "fils": 1899,
+  "eligible": false
+ },
+ {
+  "sku": "oral-care/gum-soft-picks-original-50-pack/",
+  "name": "GUM Soft-Picks Original 50 Pack",
+  "fils": 2625,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-soft-picks-pro-30-pack/",
+  "name": "GUM Soft-Picks Pro Medium 30 Pack",
+  "fils": 3582,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-technique-compact-toothbrush-medium/",
+  "name": "GUM Technique+ Medium Toothbrush",
+  "fils": 994,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-technique-compact-toothbrush-soft/",
+  "name": "GUM Technique+ Soft Compact Toothbrush",
+  "fils": 1399,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-trav-ler-interdental-brushes-0-8-mm-6-pack/",
+  "name": "GUM Trav-Ler Interdental Brushes 0.8 mm 6 Pack",
+  "fils": 1913,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-trav-ler-interdental-brushes-1-1-mm-6-pack/",
+  "name": "GUM Trav-Ler Interdental Brushes 1.1 mm 6 Pack",
+  "fils": 2015,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-trav-ler-interdental-brushes-1-2-mm-6-pack/",
+  "name": "GUM Trav-Ler Interdental Brushes 1.2 mm 6 Pack",
+  "fils": 2015,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-trav-ler-interdental-brushes-1-3-mm-6-pack/",
+  "name": "GUM Trav-Ler Interdental Brushes 1.3 mm 6 Pack",
+  "fils": 2015,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-trav-ler-interdental-brushes-1-4-mm-6-pack/",
+  "name": "GUM Trav-Ler Interdental Brushes 1.4 mm 6 Pack",
+  "fils": 2015,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-trav-ler-interdental-brushes-1-6-mm-6-pack/",
+  "name": "GUM Trav-Ler Interdental Brushes 1.6 mm 6 Pack",
+  "fils": 2189,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-travel-toothbrush/",
+  "name": "GUM Travel Toothbrush",
+  "fils": 1440,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/gum-twisted-floss-30-m/",
+  "name": "GUM Twisted Floss Minty Green Tea 30 m",
+  "fils": 2560,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/herbatint-permanent-hair-colour-gel-1n-black/",
+  "name": "Herbatint Permanent Hair Colour Gel 1N Black",
+  "fils": 7800,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/herbatint-permanent-hair-colour-gel-3n-dark-chestnut/",
+  "name": "Herbatint Permanent Hair Colour Gel 3N Dark Chestnut",
+  "fils": 7800,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/herbatint-permanent-hair-colour-gel-7n-blonde/",
+  "name": "Herbatint Permanent Hair Colour Gel 7N Blonde",
+  "fils": 7800,
+  "eligible": true
+ },
+ {
+  "sku": "first-aid/range/hy6301-waterproof-transparent-assorted-plasters-40-pieces/",
+  "name": "HY6301 Waterproof Transparent Assorted Plasters — 40 Pieces",
+  "fils": 2500,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/intuition-touch-up-eyebrow-razors-3-pack/",
+  "name": "Intuition Touch-Up Eyebrow Razors 3 Pack",
+  "fils": 1825,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-bath-200-ml/",
+  "name": "Johnson’s Baby Bath 200 ml",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-oil-200-ml/",
+  "name": "Johnson’s Baby Oil 200 ml",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-powder-100-g/",
+  "name": "Johnson’s Baby Powder 100 g",
+  "fils": 1200,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-powder-200-g/",
+  "name": "Johnson’s Baby Powder 200 g",
+  "fils": 1900,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-shampoo-200-ml/",
+  "name": "Johnson’s Baby Shampoo 200 ml",
+  "fils": 1300,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-shampoo-300-ml/",
+  "name": "Johnson’s Baby Shampoo 300 ml",
+  "fils": 1700,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/johnsons-baby-soft-lotion-200-ml/",
+  "name": "Johnson’s Baby Soft Lotion 200 ml",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/jolen-creme-bleach-28-g/",
+  "name": "Jolen Creme Bleach 28 g",
+  "fils": 4650,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/junsui-naturals-ice-cool-face-wash-100-g/",
+  "name": "Junsui Naturals Ice Cool Face Wash — 100 g",
+  "fils": 825,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/junsui-pimple-fighting-face-wash-100-g/",
+  "name": "Junsui Pimple Fighting Face Wash — 100 g",
+  "fils": 1470,
+  "eligible": false
+ },
+ {
+  "sku": "kl-gold-creatine-300g-new/",
+  "name": "Kevin Levrone Gold Creatine - 300 g",
+  "fils": 11500,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-baby-teething-gel-30-ml/",
+  "name": "KIN Baby Teething Gel 30 ml",
+  "fils": 2900,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-care-mouthwash-250-ml/",
+  "name": "KIN Care Mouthwash — 250 ml",
+  "fils": 3800,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-daily-aloe-vera-toothpaste-125-ml/",
+  "name": "KIN Daily Aloe Vera Toothpaste — 125 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-care-mouthwash-500-ml/",
+  "name": "KIN Daily Use Mouthwash with Fluoride — 500 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-dental-floss-50-m/",
+  "name": "KIN Dental Floss — 50 m",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-fresh-spray-10-ml/",
+  "name": "KIN Fresh Spray — 10 ml",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-gingival-complex-mouthwash-250-ml/",
+  "name": "KIN Gingival Complex Mouthwash — 250 ml",
+  "fils": 4200,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-gingival-complex-toothpaste-75-ml/",
+  "name": "KIN Gingival Complex Toothpaste — 75 ml",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-gingival-toothpaste-75-ml/",
+  "name": "KIN Gingival Toothpaste — 75 ml",
+  "fils": 3200,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/kin-whitening-toothpaste-75-ml/",
+  "name": "KIN Whitening Toothpaste — 75 ml",
+  "fils": 3200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/kotex-maxi-night-16-pads/",
+  "name": "Kotex Maxi Night 16 Pads",
+  "fils": 3384,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/kotex-maxi-night-24-pads/",
+  "name": "Kotex Maxi Night with Wings 24 Pads",
+  "fils": 3040,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/kotex-maxi-thick-normal-blue-30-pads/",
+  "name": "Kotex Maxi Protect Thick Normal Pads with Wings 30 Pack",
+  "fils": 2880,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/kotex-maxi-super-green-30-pads/",
+  "name": "Kotex Maxi Thick Super 30 Pads",
+  "fils": 1781,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/loreal-paris-elvive-extraordinary-oil-jojoba-hair-serum-100-ml/",
+  "name": "L’Oréal Paris Elvive Extraordinary Oil Jojoba Hair Serum 100 ml",
+  "fils": 6951,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-anthelios-anti-shine-spf50-mist-spray-75ml/",
+  "name": "La Roche-Posay Anthelios Anti-Shine SPF50 Mist Spray 75ml",
+  "fils": 11300,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-anthelios-dermo-pediatrics-baby-lotion-spf50-50ml/",
+  "name": "La Roche-Posay Anthelios Dermo-Pediatrics Baby Lotion SPF50+ 50ml",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-anthelios-uvmune-400-spf50-oil-control-gel-cream-50ml/",
+  "name": "La Roche-Posay Anthelios UVMune 400 SPF50+ Oil Control Gel Cream 50ml",
+  "fils": 14800,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-anthelios-uvmune-400-spf50-ultra-cream-50ml/",
+  "name": "La Roche-Posay Anthelios UVMune 400 SPF50+ Ultra Cream 50ml",
+  "fils": 14800,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-cicaplast-baume-b5-100ml/",
+  "name": "La Roche-Posay Cicaplast Baume B5+ 100ml",
+  "fils": 15000,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-effaclar-micro-peeling-purifying-gel-400ml/",
+  "name": "La Roche-Posay Effaclar Micro Peeling Purifying Gel 400ml",
+  "fils": 17700,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-effaclar-micro-peeling-face-and-body-cleanser-200-ml/",
+  "name": "La Roche-Posay Effaclar Micro-Peeling Face and Body Cleanser 200 ml",
+  "fils": 12600,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-effaclar-purifying-cleansing-foaming-gel-400ml/",
+  "name": "La Roche-Posay Effaclar Purifying Cleansing Foaming Gel 400ml",
+  "fils": 16000,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-effaclar-ultra-concentrate-serum-30ml/",
+  "name": "La Roche-Posay Effaclar Ultra Concentrate Serum 30ml",
+  "fils": 19900,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-hyalu-b5-eye-serum-15ml/",
+  "name": "La Roche-Posay Hyalu B5 Eye Serum 15ml",
+  "fils": 16600,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-pure-vitamin-c12-serum-30ml/",
+  "name": "La Roche-Posay Pure Vitamin C12 Serum 30ml",
+  "fils": 22100,
+  "eligible": true
+ },
+ {
+  "sku": "la-roche-posay-retinol-b3-anti-ageing-serum-30ml/",
+  "name": "La Roche-Posay Retinol B3 Anti-Ageing Serum 30ml",
+  "fils": 22100,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-blackberry-shine-lip-balm/",
+  "name": "Labello Blackberry Shine Lip Balm",
+  "fils": 1150,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-cherry-shine-lip-balm/",
+  "name": "Labello Cherry Shine Lip Balm",
+  "fils": 1289,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-men-active-care-lip-balm-spf-15/",
+  "name": "Labello Men Active Care Lip Balm SPF 15",
+  "fils": 1289,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-original-classic-lip-balm/",
+  "name": "Labello Original Classic Lip Balm",
+  "fils": 1289,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-peach-shine-lip-balm/",
+  "name": "Labello Peach Shine Lip Balm",
+  "fils": 1260,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-pomegranate-shine-lip-balm/",
+  "name": "Labello Pomegranate Shine Lip Balm",
+  "fils": 1125,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-soft-rose-lip-balm/",
+  "name": "Labello Soft Rose Lip Balm",
+  "fils": 1624,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-strawberry-shine-lip-balm/",
+  "name": "Labello Strawberry Shine Lip Balm",
+  "fils": 1289,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/labello-watermelon-shine-lip-balm/",
+  "name": "Labello Watermelon Shine Lip Balm",
+  "fils": 1125,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/lil-lets-baby-organic-cotton-balls-100-pack/",
+  "name": "Lil-Lets Baby Cotton Wool Balls 100 Pack",
+  "fils": 1900,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/lil-lets-maternity-maxi-pads-10-pack/",
+  "name": "Lil-Lets Maternity Maxi Pads 10 Pack",
+  "fils": 1663,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/lil-lets-non-applicator-regular-tampons-16-pack/",
+  "name": "Lil-Lets Regular Non-Applicator Tampons 16 Pack",
+  "fils": 2100,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/listerine-cool-mint-mouthwash-250-ml/",
+  "name": "Listerine Cool Mint Mouthwash 250 ml",
+  "fils": 1040,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/listerine-original-mouthwash-250-ml/",
+  "name": "Listerine Original Mouthwash 250 ml",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/louis-widmer-non-perfumed-deo-cream-40-ml/",
+  "name": "Louis Widmer Non-Perfumed Deo Cream 40 ml",
+  "fils": 7560,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/mentos-pure-fresh-bubble-nano-10-pieces/",
+  "name": "Mentos Pure Fresh Bubble Nano — 10 Pieces",
+  "fils": 1000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/mentos-pure-fresh-strawberry-nano-10-pieces/",
+  "name": "Mentos Pure Fresh Strawberry Nano — 10 Pieces",
+  "fils": 1000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/mentos-tutti-frutti-gum-38-pieces/",
+  "name": "Mentos Tutti Frutti Gum — 38 Pieces",
+  "fils": 1800,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/mentos-white-peppermint-gum-38-pieces/",
+  "name": "Mentos White Peppermint Gum — 38 Pieces",
+  "fils": 1800,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/mielle-rosemary-mint-scalp-and-hair-oil/",
+  "name": "Mielle Rosemary Mint Scalp and Hair Oil",
+  "fils": 4900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/mielle-rosemary-mint-strengthening-conditioner/",
+  "name": "Mielle Rosemary Mint Strengthening Conditioner",
+  "fils": 5700,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/mielle-rosemary-mint-strengthening-shampoo/",
+  "name": "Mielle Rosemary Mint Strengthening Shampoo",
+  "fils": 5700,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/molicare-green-5d-extra-adult-diapers-large-30-pack/",
+  "name": "MoliCare Green 5D Extra Adult Diapers — Large, 30 Pack",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/molicare-green-5d-extra-adult-diapers-xl-14-pack/",
+  "name": "MoliCare Green 5D Extra Adult Diapers — XL, 14 Pack",
+  "fils": 9500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/molicare-mobile-pull-up-adult-diapers-large-14-pack/",
+  "name": "MoliCare Mobile Pull-Up Adult Diapers — Large, 14 Pack",
+  "fils": 11000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/molicare-mobile-pull-up-adult-diapers-medium-14-pack/",
+  "name": "MoliCare Mobile Pull-Up Adult Diapers — Medium, 14 Pack",
+  "fils": 10000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/molicare-mobile-pull-up-adult-diapers-xl-14-pack/",
+  "name": "MoliCare Mobile Pull-Up Adult Diapers — XL, 14 Pack",
+  "fils": 13500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/molicare-premium-blue-mobile-adult-diapers-xxl-14-pack/",
+  "name": "MoliCare Premium Blue Mobile Adult Diapers — XXL, 14 Pack",
+  "fils": 19500,
+  "eligible": true
+ },
+ {
+  "sku": "muscle-tech-platinum-multivitamin-90-tabs-new-pack/",
+  "name": "MuscleTech Platinum Multivitamin - 90 tablets",
+  "fils": 9500,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/mustela-1-2-3-vitamin-barrier-cream-50-ml/",
+  "name": "Mustela 1 2 3 Vitamin Barrier Cream 50 ml",
+  "fils": 4410,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/natrapel-family-protection-tick-and-insect-repellent-spray-100-ml/",
+  "name": "Natrapel Family Protection Tick and Insect Repellent Spray 100 ml",
+  "fils": 5100,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/natrapel-lemon-eucalyptus-insect-repellent-spray-100-ml/",
+  "name": "Natrapel Lemon Eucalyptus Insect Repellent Spray 100 ml",
+  "fils": 5145,
+  "eligible": true
+ },
+ {
+  "sku": "nt-apple-cider-vinegar-60cap/",
+  "name": "Nature's Truth Apple Cider Vinegar 1200 mg - 60 capsules",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "natures-truth-fish-oil-2400-mg-lemon-250-softgels/",
+  "name": "Nature's Truth Fish Oil 2400 mg - Natural lemon flavour, 250 softgels",
+  "fils": 19900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/natures-truth-ginkgo-biloba-200-capsules/",
+  "name": "Nature’s Truth Ginkgo Biloba 200 Capsules",
+  "fils": 22500,
+  "eligible": true
+ },
+ {
+  "sku": "nt-korean-ginseng-75cap/",
+  "name": "Nature's Truth Korean Ginseng - 75 capsules",
+  "fils": 15500,
+  "eligible": true
+ },
+ {
+  "sku": "natures-truth-potassium-gluconate-595-mg-100-caplets/",
+  "name": "Nature's Truth Potassium Gluconate 595 mg - 100 coated caplets",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "nt-collagen-powder-7oz-198g/",
+  "name": "Nature's Truth Ultra Collagen - 198 g / 7 oz",
+  "fils": 15500,
+  "eligible": true
+ },
+ {
+  "sku": "nt-hair-skin-nails-60cap/",
+  "name": "Nature's Truth Ultra Hair, Skin & Nails + Biotin - 60 coated caplets",
+  "fils": 18500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/neocell-collagen-pep-pomegranate-liquid-473-ml/",
+  "name": "NeoCell Collagen + C Pomegranate Liquid 473 ml",
+  "fils": 27400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/neocell-collagen-beauty-builder-capsules-150-pack/",
+  "name": "NeoCell Collagen Beauty Builder 150 Caplets",
+  "fils": 24900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/neocell-hyaluronic-acid-100-mg-capsules-60-pack/",
+  "name": "NeoCell Hyaluronic Acid 100 mg 60 Capsules",
+  "fils": 21900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/neocell-marine-collagen-pep-hylrnc-acid-capsules-120-pack/",
+  "name": "NeoCell Marine Collagen with Hyaluronic Acid 120 Capsules",
+  "fils": 20400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/neocell-super-collagen-peptides-powder-200-g/",
+  "name": "NeoCell Super Collagen Peptides Powder 200 g",
+  "fils": 10780,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/neocell-super-collagen-with-vitamin-c-and-biotin-180-tablets/",
+  "name": "NeoCell Super Collagen with Vitamin C and Biotin 180 Tablets",
+  "fils": 18900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/neutrogena-hydro-boost-water-gel-50-ml/",
+  "name": "Neutrogena Hydro Boost Water Gel 50 ml",
+  "fils": 5950,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/nivea-men-silver-protect-roll-on-50-ml/",
+  "name": "NIVEA MEN Silver Protect Roll-On 50 ml",
+  "fils": 1999,
+  "eligible": true
+ },
+ {
+  "sku": "first-aid/range/novamed-hot-and-cold-gel-pack/",
+  "name": "Novamed Hot And Cold Gel Pack",
+  "fils": 2835,
+  "eligible": false
+ },
+ {
+  "sku": "health-devices/novamed-n-04-blood-pressure-monitor/",
+  "name": "Novamed N-04 Blood Pressure Monitor",
+  "fils": 11500,
+  "eligible": false
+ },
+ {
+  "sku": "health-devices/novamed-n-96-hearing-aid/",
+  "name": "Novamed N-96 Hearing Aid",
+  "fils": 14500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/now-b-50-vitamin-b-complex-100-veg-capsules/",
+  "name": "NOW B-50 Vitamin B Complex 100 Veg Capsules",
+  "fils": 12900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-biotin-1000-mcg-100-veg-capsules/",
+  "name": "NOW Biotin 1000 mcg 100 Veg Capsules",
+  "fils": 6320,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-brewers-yeast-200-tablets/",
+  "name": "NOW Brewer’s Yeast 200 Tablets",
+  "fils": 6300,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-c1000-mg-rose-hips-tablets-100-pack/",
+  "name": "NOW C-1000 with Rose Hips 100 Tablets",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-cal-mag-100-tablets/",
+  "name": "NOW Cal-Mag — 100 Tablets",
+  "fils": 9400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-calcium-magnesium-with-vitamin-d-30-softgels/",
+  "name": "NOW Calcium & Magnesium with Vitamin D — 30 Softgels",
+  "fils": 4190,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-cod-liver-oil-1000-mg-softgels-90-pack/",
+  "name": "NOW Cod Liver Oil 1000 mg 90 Softgels",
+  "fils": 10500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-coq10-50-mg-with-vitamin-e-selenium-50-softgels/",
+  "name": "NOW CoQ10 50 mg with Vitamin E & Selenium — 50 Softgels",
+  "fils": 15800,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-coq10-100-mg-50-capsules/",
+  "name": "NOW CoQ10 100 mg — 50 Capsules",
+  "fils": 21810,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/now-e-400-vitamin-e-50-softgels/",
+  "name": "NOW E-400 Vitamin E 50 Softgels",
+  "fils": 6839,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-fenugreek-500-mg-100-veg-capsules/",
+  "name": "NOW Fenugreek 500 mg 100 Veg Capsules",
+  "fils": 8400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-glutathione-500-mg-60-capsules/",
+  "name": "NOW Glutathione 500 mg — 60 Capsules",
+  "fils": 31339,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-l-arginine-1000-mg-120-tablets/",
+  "name": "NOW L-Arginine 1000 mg — 120 Tablets",
+  "fils": 19905,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-liquid-chlorophyll-with-mint-16-fl-oz/",
+  "name": "NOW Liquid Chlorophyll with Mint — 16 fl oz",
+  "fils": 17048,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-magnesium-citrate-120-capsules/",
+  "name": "NOW Magnesium Citrate — 120 Capsules",
+  "fils": 12286,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-magnesium-glycinate-180-tablets/",
+  "name": "NOW Magnesium Glycinate — 180 Tablets",
+  "fils": 19905,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-magnesium-malate-1000-mg-180-tablets/",
+  "name": "NOW Magnesium Malate 1,000 mg — 180 Tablets",
+  "fils": 19400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-magtein-90-capsules/",
+  "name": "NOW Magtein — 90 Capsules",
+  "fils": 30381,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-methyl-folate-1000-mcg-90-tablets/",
+  "name": "NOW Methyl Folate 1000 mcg — 90 Tablets",
+  "fils": 12762,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-milk-thistle-silymarin-150-mg-60-capsules/",
+  "name": "NOW Milk Thistle Silymarin 150 mg — 60 Capsules",
+  "fils": 8096,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-odorless-garlic-100-softgels/",
+  "name": "NOW Odorless Garlic 100 Softgels",
+  "fils": 8400,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-omega-3-200-capsules/",
+  "name": "NOW Omega-3 — 200 Capsules",
+  "fils": 17048,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/now-peppermint-oil-1-oz/",
+  "name": "NOW Peppermint Oil — 1 oz",
+  "fils": 7048,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-probiotic-10-25-billion-50-capsules/",
+  "name": "NOW Probiotic-10 25 Billion — 50 Capsules",
+  "fils": 21900,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/now-pure-tea-tree-oil-1-oz/",
+  "name": "NOW Pure Tea Tree Oil — 1 oz",
+  "fils": 7524,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/now-rosemary-oil-1-oz/",
+  "name": "NOW Rosemary Oil — 1 oz",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-spirulina-500-mg-200-tablets/",
+  "name": "NOW Spirulina 500 mg — 200 Tablets",
+  "fils": 16096,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-super-omega-3-6-9-90-capsules/",
+  "name": "NOW Super Omega 3-6-9 — 90 Capsules",
+  "fils": 13500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-tri-chromium-500-mcg-with-cinnamon-180-capsules/",
+  "name": "NOW Tri-Chromium 500 mcg with Cinnamon — 180 Capsules",
+  "fils": 18572,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-turmeric-curcumin-60-capsules/",
+  "name": "NOW Turmeric Curcumin — 60 Capsules",
+  "fils": 21900,
+  "eligible": false
+ },
+ {
+  "sku": "vitamins-minerals/range/now-ultra-omega-3-90-capsules/",
+  "name": "NOW Ultra Omega-3 — 90 Capsules",
+  "fils": 21810,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-vitamin-a-d-10-000-iu-400-iu-100-pack/",
+  "name": "NOW Vitamin A & D 10,000 IU / 400 IU — 100 Pack",
+  "fils": 6571,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-vitamin-d3-1000-iu-180-capsules/",
+  "name": "NOW Vitamin D3 1000 IU — 180 Capsules",
+  "fils": 10381,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/now-vitamin-e-oil-23-000-iu-30-ml/",
+  "name": "NOW Vitamin E Oil 23,000 IU — 30 ml",
+  "fils": 13239,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-vitamin-e-1000-50-softgels/",
+  "name": "NOW Vitamin E-1000 50 Softgels",
+  "fils": 21500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-vitamin-k2-mk-7-100-mcg-60-capsules/",
+  "name": "NOW Vitamin K2 MK-7 100 mcg — 60 Capsules",
+  "fils": 15143,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-zinc-gluconate-50-mg-250-tablets/",
+  "name": "NOW Zinc Gluconate 50 mg — 250 Tablets",
+  "fils": 9429,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/now-zinc-picolinate-50-mg-60-veg-capsules/",
+  "name": "NOW Zinc Picolinate 50 mg 60 Veg Capsules",
+  "fils": 7500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/now-zma-800-mg-90-capsules/",
+  "name": "NOW ZMA 800 mg — 90 Capsules",
+  "fils": 18000,
+  "eligible": true
+ },
+ {
+  "sku": "nuc-atomic-mass-gainer-3kg-cookiescream-cookies-cream/",
+  "name": "Nuclear Nutrition Atomic Mass Gainer - Cookies & Cream, 3 kg",
+  "fils": 19900,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/protein-powders/nxt-beef-protein-isolate-mmmto-1-8-kg/",
+  "name": "NXT Beef Protein Isolate - MMMTO 1.8 kg",
+  "fils": 32500,
+  "eligible": true
+ },
+ {
+  "sku": "olimp-gold-omega-3-d3-k2-sport-edition-60-capsules/",
+  "name": "Olimp Gold Omega 3 D3 + K2 Sport Edition - 60 capsules",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "health-devices/omron-hn289-digital-scale-silky-grey/",
+  "name": "Omron HN289 Digital Scale — Silky Grey",
+  "fils": 12000,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1001-ankle-support-large/",
+  "name": "OPPO 1001 Ankle Support Large",
+  "fils": 4095,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1001-ankle-support-medium/",
+  "name": "OPPO 1001 Ankle Support Medium",
+  "fils": 4095,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1001-ankle-support-xl/",
+  "name": "OPPO 1001 Ankle Support XL",
+  "fils": 4095,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1004-ankle-support-with-straps-large/",
+  "name": "OPPO 1004 Ankle Support with Straps Large",
+  "fils": 5775,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1004-ankle-support-with-straps-medium/",
+  "name": "OPPO 1004 Ankle Support with Straps Medium",
+  "fils": 5775,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1004-ankle-support-with-straps-xl/",
+  "name": "OPPO 1004 Ankle Support with Straps XL",
+  "fils": 5775,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1084-wrist-and-thumb-support-large/",
+  "name": "OPPO 1084 Wrist and Thumb Support Large",
+  "fils": 6195,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1084-wrist-and-thumb-support-medium/",
+  "name": "OPPO 1084 Wrist and Thumb Support Medium",
+  "fils": 6195,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-1084-wrist-and-thumb-support-xl/",
+  "name": "OPPO 1084 Wrist and Thumb Support XL",
+  "fils": 6195,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2004-elastic-ankle-support-large/",
+  "name": "OPPO 2004 Elastic Ankle Support Large",
+  "fils": 2835,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2004-elastic-ankle-support-medium/",
+  "name": "OPPO 2004 Elastic Ankle Support Medium",
+  "fils": 2835,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2004-elastic-ankle-support-xl/",
+  "name": "OPPO 2004 Elastic Ankle Support XL",
+  "fils": 2835,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2022-knee-support-large/",
+  "name": "OPPO 2022 Knee Support Large",
+  "fils": 3465,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2022-knee-support-medium/",
+  "name": "OPPO 2022 Knee Support Medium",
+  "fils": 3465,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2022-knee-support-xl/",
+  "name": "OPPO 2022 Knee Support XL",
+  "fils": 3465,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2085-elastic-elbow-support-large/",
+  "name": "OPPO 2085 Elastic Elbow Support Large",
+  "fils": 3045,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2085-elastic-elbow-support-medium/",
+  "name": "OPPO 2085 Elastic Elbow Support Medium",
+  "fils": 3045,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2085-elastic-elbow-support-xl/",
+  "name": "OPPO 2085 Elastic Elbow Support XL",
+  "fils": 3045,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2288-wrist-splint-large/",
+  "name": "OPPO 2288 Wrist Splint Large",
+  "fils": 7560,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2288-wrist-splint-medium/",
+  "name": "OPPO 2288 Wrist Splint Medium",
+  "fils": 7560,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2288-wrist-splint-xl/",
+  "name": "OPPO 2288 Wrist Splint XL",
+  "fils": 7560,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2366-lumbar-support-medium/",
+  "name": "OPPO 2366 Lumbar Support Medium",
+  "fils": 17325,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-2366-lumbar-support-xl/",
+  "name": "OPPO 2366 Lumbar Support XL",
+  "fils": 17325,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-3187-arm-sling-with-strap-medium/",
+  "name": "OPPO 3187 Arm Sling with Strap Medium",
+  "fils": 3675,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-4091-soft-cervical-collar-large/",
+  "name": "OPPO 4091 Soft Cervical Collar Large",
+  "fils": 5513,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-4091-soft-cervical-collar-medium/",
+  "name": "OPPO 4091 Soft Cervical Collar Medium",
+  "fils": 5513,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-4091-soft-cervical-collar-xl/",
+  "name": "OPPO 4091 Soft Cervical Collar XL",
+  "fils": 5513,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-4094-rigid-cervical-collar-large/",
+  "name": "OPPO 4094 Rigid Cervical Collar Large",
+  "fils": 6825,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-4094-rigid-cervical-collar-medium/",
+  "name": "OPPO 4094 Rigid Cervical Collar Medium",
+  "fils": 6825,
+  "eligible": true
+ },
+ {
+  "sku": "supports-mobility/oppo-4094-rigid-cervical-collar-xl/",
+  "name": "OPPO 4094 Rigid Cervical Collar XL",
+  "fils": 7875,
+  "eligible": true
+ },
+ {
+  "sku": "optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-899-g/",
+  "name": "Optimum Nutrition Gold Standard 100% Whey – Double Rich Chocolate, 899 g",
+  "fils": 28500,
+  "eligible": false
+ },
+ {
+  "sku": "optimum-nutrition-gold-standard-100-whey-french-vanilla-creme-5-lb/",
+  "name": "Optimum Nutrition Gold Standard 100% Whey French Vanilla Crème 5 lb",
+  "fils": 49500,
+  "eligible": true
+ },
+ {
+  "sku": "optimum-nutrition-creatine-300-gram-unflavoured/",
+  "name": "Optimum Nutrition Micronized Creatine - 300 g",
+  "fils": 13500,
+  "eligible": true
+ },
+ {
+  "sku": "optimum-nutrition-micronized-creatine-unflavoured-600-g/",
+  "name": "Optimum Nutrition Micronized Creatine - 600 g",
+  "fils": 27500,
+  "eligible": true
+ },
+ {
+  "sku": "optimum-nutrition-performance-whey-chocolate-milkshake-3-86-lb/",
+  "name": "Optimum Nutrition Performance Whey - Chocolate Milkshake, 3.86 lb",
+  "fils": 38500,
+  "eligible": true
+ },
+ {
+  "sku": "optimum-nutrition-zma-90-caps/",
+  "name": "Optimum Nutrition ZMA - 90 capsules",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct401-expert-square-tip-tweezers/",
+  "name": "Or Bleu CT401 Expert Square Tip Tweezers",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct402-slant-tip-tweezers/",
+  "name": "Or Bleu CT402 Slant Tip Tweezers",
+  "fils": 1863,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct404-precision-slant-tip-tweezers/",
+  "name": "Or Bleu CT404 Precision Slant Tip Tweezers",
+  "fils": 3000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct405-expert-slant-tip-tweezers/",
+  "name": "Or Bleu CT405 Expert Slant Tip Tweezers",
+  "fils": 2337,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct406-diamond-slant-tip-tweezers/",
+  "name": "Or Bleu CT406 Diamond Slant Tip Tweezers",
+  "fils": 2420,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct408-square-tip-tweezers/",
+  "name": "Or Bleu CT408 Square Tip Tweezers",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct409c-satin-finish-square-tip-tweezers/",
+  "name": "Or Bleu CT409C Satin Finish Square Tip Tweezers",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct411-hardened-stainless-steel-nail-clippers/",
+  "name": "Or Bleu CT411 Hardened Stainless Steel Nail Clippers",
+  "fils": 2316,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct412-hardened-stainless-steel-toenail-clippers/",
+  "name": "Or Bleu CT412 Hardened Stainless Steel Toenail Clippers",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct413-swivel-nail-clipper/",
+  "name": "Or Bleu CT413 Swivel Nail Clipper",
+  "fils": 1890,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct418-curved-toenail-clippers/",
+  "name": "Or Bleu CT418 Curved Toenail Clippers",
+  "fils": 2095,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct419-nail-clippers-with-plastic-container/",
+  "name": "Or Bleu CT419 Nail Clippers with Plastic Container",
+  "fils": 1260,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct420-toenail-clipper/",
+  "name": "Or Bleu CT420 Toenail Clipper",
+  "fils": 1901,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct421-nail-and-cuticle-scissors/",
+  "name": "Or Bleu CT421 Nail and Cuticle Scissors",
+  "fils": 3400,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct422-extra-fine-cuticle-scissors/",
+  "name": "Or Bleu CT422 Extra-Fine Cuticle Scissors",
+  "fils": 3200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct434-nail-and-toenail-nippers/",
+  "name": "Or Bleu CT434 Nail and Toenail Nippers",
+  "fils": 4980,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct438-mini-plastic-nail-files/",
+  "name": "Or Bleu CT438 Mini Plastic Nail Files",
+  "fils": 1915,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct439-four-way-mini-nail-buffers/",
+  "name": "Or Bleu CT439 Four-Way Mini Nail Buffers",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct440-four-way-nail-buffer/",
+  "name": "Or Bleu CT440 Four-Way Nail Buffer",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct441-fibreglass-nail-file/",
+  "name": "Or Bleu CT441 Fibreglass Nail File",
+  "fils": 1890,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct443-nail-polishing-file/",
+  "name": "Or Bleu CT443 Nail Polishing File",
+  "fils": 1715,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct445-sapphire-nail-file/",
+  "name": "Or Bleu CT445 Sapphire Nail File",
+  "fils": 3248,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct446-plastic-nail-file/",
+  "name": "Or Bleu CT446 Plastic Nail File",
+  "fils": 1200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct448-cuticle-trimmer/",
+  "name": "Or Bleu CT448 Cuticle Trimmer",
+  "fils": 1676,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct450-blackhead-remover/",
+  "name": "Or Bleu CT450 Blackhead Remover",
+  "fils": 1680,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct451-precision-eyelash-curler/",
+  "name": "Or Bleu CT451 Precision Eyelash Curler",
+  "fils": 3158,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct452-double-ended-blackhead-remover/",
+  "name": "Or Bleu CT452 Double-Ended Blackhead Remover",
+  "fils": 1600,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct453-cuticle-pusher-and-cutter/",
+  "name": "Or Bleu CT453 Cuticle Pusher and Cutter",
+  "fils": 2000,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct454-nano-crystal-nail-file/",
+  "name": "Or Bleu CT454 Nano Crystal Nail File",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct459-emery-nail-files/",
+  "name": "Or Bleu CT459 Emery Nail Files",
+  "fils": 1814,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct461-wooden-handle-callus-rasp/",
+  "name": "Or Bleu CT461 Wooden Handle Callus Rasp",
+  "fils": 2400,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct462-plastic-callus-rasp/",
+  "name": "Or Bleu CT462 Plastic Callus Rasp",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct468-corn-plane-with-safety-blade/",
+  "name": "Or Bleu CT468 Corn Plane with Safety Blade",
+  "fils": 2420,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct473-stainless-steel-foot-file/",
+  "name": "Or Bleu CT473 Stainless Steel Foot File",
+  "fils": 4800,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/or-bleu-ct513-face-defuzzer-3-pack/",
+  "name": "Or Bleu CT513 Face Defuzzer 3 Pack",
+  "fils": 2600,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/oral-b-satin-floss-25-m/",
+  "name": "Oral-B Satin Floss 25 m",
+  "fils": 1299,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/palmers-baby-wipes-20-pack/",
+  "name": "Palmer’s Aloe Vera Baby Wipes 20 Pack",
+  "fils": 499,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/palmers-baby-wipes-40-pack/",
+  "name": "Palmer’s Aloe Vera Baby Wipes 40 Pack",
+  "fils": 1995,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/palmers-baby-wipes-72-pack/",
+  "name": "Palmer’s Aloe Vera Baby Wipes 72 Pack",
+  "fils": 2179,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-bergamot-formula-150-g/",
+  "name": "Palmer’s Bergamot Formula Conditioning Hair Dress 150 g",
+  "fils": 1529,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-cocoa-butter-formula-foot-magic-60-g/",
+  "name": "Palmer’s Cocoa Butter Formula Foot Magic 60 g",
+  "fils": 2368,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-cocoa-butter-formula-lip-balm-4-g/",
+  "name": "Palmer’s Cocoa Butter Formula Lip Balm 4 g",
+  "fils": 945,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-cocoa-butter-formula-massage-lotion-for-stretch-marks-250-ml/",
+  "name": "Palmer’s Cocoa Butter Formula Massage Lotion for Stretch Marks 250 ml",
+  "fils": 4347,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-cocoa-butter-formula-moisturizing-body-oil-250-ml/",
+  "name": "Palmer’s Cocoa Butter Formula Moisturizing Body Oil 250 ml",
+  "fils": 4347,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-cocoa-butter-post-natal-firming-lotion-250-ml/",
+  "name": "Palmer’s Cocoa Butter Formula Post-Natal Firming Lotion 250 ml",
+  "fils": 4909,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-coconut-oil-formula-lip-balm-4-g/",
+  "name": "Palmer’s Coconut Oil Formula Lip Balm 4 g",
+  "fils": 1410,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-coconut-oil-formula-moisture-gro-150-g/",
+  "name": "Palmer’s Coconut Oil Formula Moisture Gro 150 g",
+  "fils": 2599,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-hair-food-formula-150-g/",
+  "name": "Palmer’s Hair Food Formula 150 g",
+  "fils": 2187,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-hair-food-formula-anti-dandruff-150-g/",
+  "name": "Palmer’s Hair Food Formula Anti-Dandruff 150 g",
+  "fils": 1934,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-hair-silk-150-g/",
+  "name": "Palmer’s Hair Silk 150 g",
+  "fils": 3500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-hair-success-gro-treatment-100-g/",
+  "name": "Palmer’s Hair Success Gro Treatment 100 g",
+  "fils": 3464,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-olive-oil-formula-150-g/",
+  "name": "Palmer’s Olive Oil Formula Hairdress 150 g",
+  "fils": 2689,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-pressing-oil-formula-150-g/",
+  "name": "Palmer’s Pressing Oil Formula with Protein 150 g",
+  "fils": 1658,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/palmers-skin-success-fade-cream-for-oily-skin-75-g/",
+  "name": "Palmer’s Skin Success Fade Cream for Oily Skin 75 g",
+  "fils": 3375,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-pants-size-3-56-pack/",
+  "name": "Pampers Ultimate Comfort Pants Size 3 — 56 Pack",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-pants-size-4-50-pack/",
+  "name": "Pampers Ultimate Comfort Pants Size 4 — 50 Pack",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-size-2-46-diapers/",
+  "name": "Pampers Ultimate Comfort Size 2 — 46 Diapers",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-size-4-54-diapers/",
+  "name": "Pampers Ultimate Comfort Size 4 54 Diapers",
+  "fils": 9150,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-size-4-66-diapers/",
+  "name": "Pampers Ultimate Comfort Size 4 66 Diapers",
+  "fils": 10260,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-size-6-36-diapers/",
+  "name": "Pampers Ultimate Comfort Size 6 — 36 Diapers",
+  "fils": 3600,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pampers-ultimate-comfort-size-7-35-diapers/",
+  "name": "Pampers Ultimate Comfort Size 7 35 Diapers",
+  "fils": 9716,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/parodontax-active-gum-health-mouthwash-500-ml/",
+  "name": "Parodontax Active Gum Health Mouthwash 500 ml",
+  "fils": 4100,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/parodontax-complete-protection-extra-fresh-toothpaste-75-ml/",
+  "name": "Parodontax Complete Protection Extra Fresh Toothpaste 75 ml",
+  "fils": 3504,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/parodontax-complete-protection-whitening-toothpaste-75-ml/",
+  "name": "Parodontax Complete Protection Whitening Toothpaste 75 ml",
+  "fils": 3504,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/parodontax-extra-alcohol-free-mouthwash-300-ml/",
+  "name": "Parodontax Extra Alcohol-Free Mouthwash 300 ml",
+  "fils": 2959,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/pearl-cotton-wool-pads-80-pack/",
+  "name": "Pearl Cotton Wool Pads 80 Pack",
+  "fils": 700,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/perfectil-30-tablets/",
+  "name": "Perfectil — 30 Tablets",
+  "fils": 7143,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/perfectil-plus-hair-60-tablets/",
+  "name": "Perfectil Plus Hair — 60 Tablets",
+  "fils": 15900,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/petals-makeup-pads-3-80-value-pack/",
+  "name": "Petals Makeup Pads 3 x 80 Value Pack",
+  "fils": 1700,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/petals-makeup-pads-3-110-value-pack/",
+  "name": "Petals Makeup Pads 3 x 110 Value Pack",
+  "fils": 1900,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/petals-makeup-pads-80-pack/",
+  "name": "Petals Makeup Pads 80 Pack",
+  "fils": 899,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/petals-makeup-pads-110-pack/",
+  "name": "Petals Makeup Pads 110 Pack",
+  "fils": 1100,
+  "eligible": true
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-1001-children-plasters-10-pack/",
+  "name": "Pharmadoct 1001 Children Plasters 10 Pack",
+  "fils": 900,
+  "eligible": false
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-1003-classic-plasters-assorted-20-pack/",
+  "name": "Pharmadoct 1003 Classic Plasters Assorted 20 Pack",
+  "fils": 1000,
+  "eligible": false
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-1008-soft-plaster-assorted-30-pack/",
+  "name": "Pharmadoct 1008 Soft Plaster Assorted 30 Pack",
+  "fils": 1200,
+  "eligible": false
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-1012-classic-plaster-100-6-cm-1-pack/",
+  "name": "Pharmadoct 1012 Classic Plaster 100*6 cm 1 Pack",
+  "fils": 1000,
+  "eligible": false
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-1015-soft-plasters-assorted-4-pack/",
+  "name": "Pharmadoct 1015 Soft Plasters Assorted 4 Pack",
+  "fils": 1000,
+  "eligible": false
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-3031-feet-blister-plasters-5-pack/",
+  "name": "Pharmadoct 3031 Feet Blister Plasters 5 Pack",
+  "fils": 1900,
+  "eligible": false
+ },
+ {
+  "sku": "first-aid/range/pharmadoct-2000-cloth-roll-5-m-1-25/",
+  "name": "Pharmadoct Cloth Roll 5 m × 1.25 cm",
+  "fils": 1000,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-anti-colic-bottles-125-ml-0m-2-pack/",
+  "name": "Philips Avent Anti-Colic Bottles 125 ml 2 Pack",
+  "fils": 7799,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-anti-colic-bottles-scy103-20-white-260-ml-2-pack/",
+  "name": "Philips Avent Anti-Colic Bottles SCY103/20 — White, 260 ml, 2 Pack",
+  "fils": 10000,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-anti-colic-fast-flow-teats-6m-2-pack/",
+  "name": "Philips Avent Anti-Colic Fast Flow Teats 6m+ 2 Pack",
+  "fils": 2831,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-anti-colic-newborn-teats-0m-plus-2-pack/",
+  "name": "Philips Avent Anti-Colic Newborn Teats 0m+ 2 Pack",
+  "fils": 3950,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-slow-flow-bottle-with-airflex-vent-60-ml-0m/",
+  "name": "Philips Avent Natural Bottle 60 ml",
+  "fils": 4950,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-3-0-bottles-white-125-ml-2-pack/",
+  "name": "Philips Avent Natural Bottles 125 ml 2 Pack",
+  "fils": 10677,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-bottle-125-ml-03m/",
+  "name": "Philips Avent Natural Response Bottle 125 ml",
+  "fils": 5949,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-bottle-with-airfree-vent-125-ml-0m/",
+  "name": "Philips Avent Natural Response Bottle with AirFree Vent 125 ml",
+  "fils": 7101,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-3-0-bottles-white-260-ml-2-pack/",
+  "name": "Philips Avent Natural Response Bottles 260 ml, 2 Pack",
+  "fils": 11270,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-teats-flow-3-1m-2-pack/",
+  "name": "Philips Avent Natural Response Flow 3 Teats 2 Pack",
+  "fils": 4100,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-giraffe-bottle-260-ml/",
+  "name": "Philips Avent Natural Response Giraffe Bottle — 260 ml",
+  "fils": 7154,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-glass-bottle-120-ml-0m/",
+  "name": "Philips Avent Natural Response Glass Bottle 120 ml",
+  "fils": 7977,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-glass-bottle-scy933-01-240-ml/",
+  "name": "Philips Avent Natural Response Glass Bottle 240 ml",
+  "fils": 8387,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-teats-flow-4-3m-2-pack/",
+  "name": "Philips Avent Natural Response Teats — Flow 4, 3m+, 2 Pack",
+  "fils": 4350,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-teats-scy965-02-flow-5-6m-2-pack/",
+  "name": "Philips Avent Natural Response Teats SCY965/02 — Flow 5, 6m+, 2 Pack",
+  "fils": 4100,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-natural-response-thick-feed-teats-flow-6-6m-2-pack/",
+  "name": "Philips Avent Natural Response Thick Feed Teats — Flow 6, 6m+, 2 Pack",
+  "fils": 4600,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-ultra-air-nighttime-soothers-for-girls-618m-2-pack/",
+  "name": "Philips Avent Ultra Air Night Soothers 6–18 Months 2 Pack",
+  "fils": 5201,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-ultra-air-nighttime-soothers-for-girls-06m-2-pack/",
+  "name": "Philips Avent Ultra Air Night Soothers for Girls 0–6 Months, 2 Pack",
+  "fils": 5201,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/philips-avent-ultra-air-nighttime-soothers-for-boys-06m-2-pack/",
+  "name": "Philips Avent Ultra Air Nighttime Soothers for Boys — 0–6m, 2 Pack",
+  "fils": 5800,
+  "eligible": false
+ },
+ {
+  "sku": "mother-baby/philips-avent-ultra-soft-soothers-for-boys-06m-2-pack/",
+  "name": "Philips Avent Ultra Soft Soothers for Boys 0–6 Months 2 Pack",
+  "fils": 4999,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pigeon-baby-liquid-laundry-detergent-500-ml/",
+  "name": "Pigeon Baby Liquid Laundry Detergent 500 ml",
+  "fils": 2500,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pigeon-baby-wipes-70-pack/",
+  "name": "Pigeon Baby Wipes 70 Pack",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pigeon-comfyfeel-breast-pads-12-pack/",
+  "name": "Pigeon ComfyFeel Breast Pads 12 Pack",
+  "fils": 2310,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pigeon-comfyfeel-breast-pads-60-pack/",
+  "name": "Pigeon ComfyFeel Breast Pads 60 Pack",
+  "fils": 7875,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/pregnacare-original-tablets-30-pack/",
+  "name": "Pregnacare Original Tablets 30 Pack",
+  "fils": 5500,
+  "eligible": false
+ },
+ {
+  "sku": "skincare/range/priorin-l-liquid-formula-50-ml/",
+  "name": "Priorin L Liquid Formula 50 ml",
+  "fils": 23900,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/priorin-revitalising-shampoo-for-normal-to-dry-hair-200-ml/",
+  "name": "Priorin Revitalising Shampoo for Normal to Dry Hair 200 ml",
+  "fils": 9600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/priorin-revitalising-shampoo-for-oily-hair-200-ml/",
+  "name": "Priorin Revitalising Shampoo for Oily Hair 200 ml",
+  "fils": 9600,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pureborn-pants-size-5-1216-kg-20-pack/",
+  "name": "PureBorn Pants Size 5 20 Pack",
+  "fils": 5150,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/pureborn-pants-size-5-1216-kg-40-twin-pack/",
+  "name": "PureBorn Pants Size 5 40 Pack",
+  "fils": 9776,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/qv-baby-gentle-wash-250-g/",
+  "name": "QV Baby Gentle Wash 250 g",
+  "fils": 6720,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/qv-baby-moisturising-cream-100-g/",
+  "name": "QV Baby Moisturising Cream 100 g",
+  "fils": 6800,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/qv-baby-skin-lotion-250-ml/",
+  "name": "QV Baby Skin Lotion 250 ml",
+  "fils": 6300,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/qv-cream-100-g/",
+  "name": "QV Cream 100 g",
+  "fils": 7600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/qv-cream-250-g-pump/",
+  "name": "QV Cream 250 g Pump",
+  "fils": 12810,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/qv-face-moisturising-day-cream-spf-30-75-g/",
+  "name": "QV Face Moisturising Day Cream SPF 30 75 g",
+  "fils": 11400,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/qv-face-nurturing-night-cream-50-g/",
+  "name": "QV Face Nurturing Night Cream 50 g",
+  "fils": 11200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/qv-lip-balm-15-g/",
+  "name": "QV Lip Balm — 15 g",
+  "fils": 4600,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-caffeine-shampoo-with-ginseng-200-ml/",
+  "name": "Rausch Caffeine Shampoo with Ginseng 200 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-care-shampoo-with-swiss-herbs-200-ml/",
+  "name": "Rausch Care Shampoo with Swiss Herbs 200 ml",
+  "fils": 11026,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-chamomile-and-amaranth-repair-shampoo-200-ml/",
+  "name": "Rausch Chamomile and Amaranth Repair Shampoo 200 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-coltsfoot-shampoo-200-ml/",
+  "name": "Rausch Coltsfoot Shampoo 200 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-nourishing-shampoo-with-egg-oil-200-ml/",
+  "name": "Rausch Nourishing Shampoo with Egg Oil 200 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-original-hair-tincture-200-ml/",
+  "name": "Rausch Original Hair Tincture 200 ml",
+  "fils": 23625,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-seaweed-degreasing-shampoo-200-ml/",
+  "name": "Rausch Seaweed Degreasing Shampoo 200 ml",
+  "fils": 11025,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-volume-shampoo-with-mallow-200-ml/",
+  "name": "Rausch Volume Shampoo with Mallow 200 ml",
+  "fils": 9975,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/rausch-willow-bark-treatment-shampoo-200-ml/",
+  "name": "Rausch Willow Bark Treatment Shampoo 200 ml",
+  "fils": 9371,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/sebamed-anti-dandruff-shampoo-200-ml/",
+  "name": "Sebamed Anti-Dandruff Shampoo 200 ml",
+  "fils": 2900,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/sebamed-baby-body-lotion-200-ml/",
+  "name": "Sebamed Baby Body Lotion 200 ml",
+  "fils": 2707,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/sebamed-baby-bubble-bath-200-ml/",
+  "name": "Sebamed Baby Bubble Bath 200 ml",
+  "fils": 2100,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/sebamed-baby-diaper-rash-cream-100-ml/",
+  "name": "Sebamed Baby Diaper Rash Cream 100 ml",
+  "fils": 2366,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/sebamed-baby-gentle-wash-200-ml/",
+  "name": "Sebamed Baby Gentle Wash 200 ml",
+  "fils": 2310,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/sebamed-baby-shampoo-150-ml/",
+  "name": "Sebamed Baby Shampoo 150 ml",
+  "fils": 1649,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/sebamed-intimate-wash-ph-3-8-200-ml/",
+  "name": "Sebamed Intimate Wash pH 3.8 200 ml",
+  "fils": 2681,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/sebamed-intimate-wash-ph-6-8-50-plus-200-ml/",
+  "name": "Sebamed Intimate Wash pH 6.8 50+ 200 ml",
+  "fils": 3868,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/sebamed-lip-defense-spf-30/",
+  "name": "Sebamed Lip Defense SPF 30",
+  "fils": 1400,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/sensodyne-herbal-multi-care-toothpaste-100-g/",
+  "name": "Sensodyne Herbal Multi Care Toothpaste 100 g",
+  "fils": 3504,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/sensodyne-repair-and-protect-extra-soft-toothbrush/",
+  "name": "Sensodyne Repair and Protect Extra Soft Toothbrush",
+  "fils": 3099,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-gold-1-800-g/",
+  "name": "Similac Gold 1 — 800 g",
+  "fils": 11514,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-gold-1-advance-400-g/",
+  "name": "Similac Gold 1 Advance — 400 g",
+  "fils": 6176,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-gold-2-400-g/",
+  "name": "Similac Gold 2 — 400 g",
+  "fils": 6500,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-gold-2-800-g/",
+  "name": "Similac Gold 2 — 800 g",
+  "fils": 11514,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-total-comfort-1-360-g/",
+  "name": "Similac Total Comfort 1 — 360 g",
+  "fils": 5566,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-total-comfort-1-820-g/",
+  "name": "Similac Total Comfort 1 — 820 g",
+  "fils": 11303,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-total-comfort-2-820-g/",
+  "name": "Similac Total Comfort 2 — 820 g",
+  "fils": 12684,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-total-comfort-3-360-g/",
+  "name": "Similac Total Comfort 3 — 360 g",
+  "fils": 5748,
+  "eligible": true
+ },
+ {
+  "sku": "mother-baby/similac-total-comfort-3-820-g/",
+  "name": "Similac Total Comfort 3 — 820 g",
+  "fils": 12320,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/skin-doctor-sulfur-soap-80-g/",
+  "name": "Skin Doctor Sulfur Soap 80 g",
+  "fils": 1500,
+  "eligible": true
+ },
+ {
+  "sku": "sugarbear-hair-vitamins-62gum-2months-sup/",
+  "name": "SugarbearPro Hair Vitamins - 62 gummies",
+  "fils": 19500,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/sunshine-nutrition-b-complex-50-100-vegetable-capsules/",
+  "name": "Sunshine Nutrition B-Complex 50 100 Vegetable Capsules",
+  "fils": 13440,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/sunshine-nutrition-biotin-1000-mcg-100-tablets/",
+  "name": "Sunshine Nutrition Biotin 1000 mcg 100 Tablets",
+  "fils": 9975,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/sunshine-nutrition-cool-gummies-vitamin-d3-60-gummies/",
+  "name": "Sunshine Nutrition Cool Gummies Vitamin D3 60 Gummies",
+  "fils": 6195,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/sunshine-vitamin-c-1000-mg-orange-20-effervescent-tablets/",
+  "name": "Sunshine Vitamin C 1000 mg Orange — 20 Effervescent Tablets",
+  "fils": 2700,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/the-ordinary-alpha-arbutin-2-plus-ha-30-ml/",
+  "name": "The Ordinary Alpha Arbutin 2% + HA 30 ml",
+  "fils": 7200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/the-ordinary-ascorbic-acid-8-plus-alpha-arbutin-2-30-ml/",
+  "name": "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% 30 ml",
+  "fils": 4700,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/the-ordinary-hyaluronic-acid-2-plus-b5-30-ml/",
+  "name": "The Ordinary Hyaluronic Acid 2% + B5 30 ml",
+  "fils": 8700,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/the-ordinary-niacinamide-10-plus-zinc-1-30-ml/",
+  "name": "The Ordinary Niacinamide 10% + Zinc 1% 30 ml",
+  "fils": 4450,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/the-ordinary-salicylic-acid-2-solution-30-ml/",
+  "name": "The Ordinary Salicylic Acid 2% Solution 30 ml",
+  "fils": 9975,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/tung-gel-fresh-mint/",
+  "name": "TUNG Gel Fresh Mint 85 g",
+  "fils": 3600,
+  "eligible": false
+ },
+ {
+  "sku": "oral-care/tung-kids-tongue-brush/",
+  "name": "Tung Kids Tongue Brush",
+  "fils": 3150,
+  "eligible": false
+ },
+ {
+  "sku": "oral-care/tung-gel-kids/",
+  "name": "TUNG Kids Wild Strawberry Gel 85 g",
+  "fils": 3500,
+  "eligible": true
+ },
+ {
+  "sku": "oral-care/tung-tongue-brush/",
+  "name": "Tung Tongue Brush",
+  "fils": 4350,
+  "eligible": false
+ },
+ {
+  "sku": "personal-care-hygiene/u-and-me-pure-cotton-buds-100-sticks/",
+  "name": "U&Me Pure Cotton Buds 100 Sticks",
+  "fils": 200,
+  "eligible": true
+ },
+ {
+  "sku": "sports-nutrition/ultramade-cr5-creatine-gummies-blue-raspberry-60-gummies/",
+  "name": "Ultramade CR5 Creatine Gummies Blue Raspberry 60 Gummies",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "personal-care-hygiene/vaco-sensitive-mosquito-repellent-spray-80-ml/",
+  "name": "VACO Sensitive Mosquito Repellent Spray 80 ml",
+  "fils": 3000,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vaseline-original-petroleum-jelly-50-ml/",
+  "name": "Vaseline Original Petroleum Jelly 50 ml",
+  "fils": 700,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vaseline-original-petroleum-jelly-100-ml/",
+  "name": "Vaseline Original Petroleum Jelly 100 ml",
+  "fils": 1100,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vaseline-original-petroleum-jelly-250-ml/",
+  "name": "Vaseline Original Petroleum Jelly 250 ml",
+  "fils": 2200,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vegetal-bio-colour-beard-and-moustache-dark-brown/",
+  "name": "Vegetal Bio Colour Beard and Moustache Dark Brown",
+  "fils": 5775,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vegetal-bio-colour-beard-and-moustache-soft-black/",
+  "name": "Vegetal Bio Colour Beard and Moustache Soft Black",
+  "fils": 5775,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vegetal-bio-colour-brown-hair-colour-100-g/",
+  "name": "Vegetal Bio Colour Brown Hair Colour 100 g",
+  "fils": 4610,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vegetal-bio-colour-dark-brown-hair-colour-100-g/",
+  "name": "Vegetal Bio Colour Dark Brown Hair Colour 100 g",
+  "fils": 5400,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vegetal-bio-colour-soft-black-hair-colour-100-g/",
+  "name": "Vegetal Bio Colour Soft Black Hair Colour 100 g",
+  "fils": 4585,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/vegetal-organic-henna-100-g/",
+  "name": "Vegetal Organic Henna Powder 100 g",
+  "fils": 1099,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-7-days-antiperspirant-treatment-cream-30ml/",
+  "name": "Vichy 7 Days Antiperspirant Treatment Cream 30ml",
+  "fils": 8400,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-48-hour-no-marks-anti-perspirant-spray-deodorant-125ml/",
+  "name": "Vichy 48 Hour Anti-Perspirant Spray Deodorant 125ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-48hr-beauty-antiperspirant-roll-on-50ml/",
+  "name": "Vichy 48Hr Beauty Antiperspirant Roll-On 50ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-48hr-intensive-antiperspirant-treatment-roll-on-50ml/",
+  "name": "Vichy 48Hr Intensive Antiperspirant Treatment Roll-On 50ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-48hr-mineral-deodorant-roll-on-50ml/",
+  "name": "Vichy 48Hr Mineral Deodorant Roll-On 50ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-48hr-mineral-deodorant-spray-125ml/",
+  "name": "Vichy 48Hr Mineral Deodorant Spray 125ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-48hr-soothing-antiperspirant-for-sensitive-or-depilated-skin-roll-on-50ml/",
+  "name": "Vichy 48Hr Soothing Antiperspirant For Sensitive Or Depilated Skin Roll-On 50ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-72hr-stress-resist-antiperspirant-roll-on-50ml/",
+  "name": "Vichy 72Hr Stress Resist Antiperspirant Roll-On 50ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-96hr-clinical-control-deodorant-women-roll-on-50ml/",
+  "name": "Vichy 96Hr Clinical Control Deodorant Women Roll-On 50ml",
+  "fils": 8400,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-dercos-anti-dandruff-ds-shampoo-for-dry-hair-200ml/",
+  "name": "Vichy Dercos Anti-Dandruff DS Shampoo For Dry Hair 200ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-dercos-anti-dandruff-ds-shampoo-for-normal-to-oily-hair-200ml/",
+  "name": "Vichy Dercos Anti-Dandruff DS Shampoo For Normal To Oily Hair 200ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-dercos-anti-dandruff-shampoo-for-sensitive-scalp-200ml/",
+  "name": "Vichy Dercos Anti-Dandruff Shampoo For Sensitive Scalp 200ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-dercos-energising-stimulator-shampoo-200ml/",
+  "name": "Vichy Dercos Energising Stimulator Shampoo 200ml",
+  "fils": 11900,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-homme-72hr-extreme-control-antiperspirant-roll-on-50ml/",
+  "name": "Vichy Homme 72Hr Extreme Control Antiperspirant Roll-On 50ml",
+  "fils": 8000,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-homme-clinical-control-96h-detranspirant-anti-odor-50ml/",
+  "name": "Vichy Homme Clinical Control 96H Detranspirant Anti-odor 50ml",
+  "fils": 8400,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-liftactiv-vitamin-c-skin-corrector-serum-20ml/",
+  "name": "Vichy LiftActiv Vitamin C Skin Corrector Serum 20ml",
+  "fils": 25700,
+  "eligible": true
+ },
+ {
+  "sku": "vichy-normaderm-phytosolution-intensive-purifying-gel-200ml/",
+  "name": "Vichy Normaderm Phytosolution Intensive Purifying Gel 200ml",
+  "fils": 11100,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/vitabiotics-feroglobin-b12-liquid-200-ml/",
+  "name": "Vitabiotics Feroglobin B12 Liquid 200 ml",
+  "fils": 4200,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/feroglobin-capsules-30-pack/",
+  "name": "Vitabiotics Feroglobin Capsules 30 Pack",
+  "fils": 4800,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/osteocare-original-tablets-30-pack/",
+  "name": "Vitabiotics Osteocare Original 30 Tablets",
+  "fils": 4100,
+  "eligible": true
+ },
+ {
+  "sku": "vitamins-minerals/range/pregnacare-breast-feeding-tablets-capsules-84-pack/",
+  "name": "Vitabiotics Pregnacare Breast-Feeding 84 Pack",
+  "fils": 12500,
+  "eligible": true
+ },
+ {
+  "sku": "skincare/range/welloxon-9-liquid-developer-60-ml/",
+  "name": "Welloxon 9% Liquid Developer 60 ml",
+  "fils": 850,
+  "eligible": true
+ },
+ {
+  "sku": "health-devices/wolaid-adult-nebulizer-mask-kit/",
+  "name": "Wolaid Adult Nebulizer Mask Kit",
+  "fils": 3000,
+  "eligible": true
+ },
+ {
+  "sku": "health-devices/wolaid-insulin-cooling-travel-case/",
+  "name": "Wolaid Insulin Cooling Travel Case",
+  "fils": 7900,
+  "eligible": true
+ },
+ {
+  "sku": "health-devices/woltest-pregnancy-test-cassette/",
+  "name": "Woltest Pregnancy Test Cassette",
+  "fils": 1500,
+  "eligible": true
+ }
+]

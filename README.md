@@ -1,45 +1,49 @@
-# Al Alia Care • JSV Market relay
+# Al Alia Care • JS Ventures WhatsApp gateway
 
-Private prototype. The web server queues an order, and a Node process on your own computer checks the queue and submits a single WhatsApp message to the pharmacy. The customer does not need WhatsApp. The pharmacy confirms availability, delivery details and payment with the customer. No card handling or new pharmacy dashboard.
+Backend only. Lovable hosts the separate storefront. Its server function submits an order to the gateway, which validates the price and stores an encrypted request in Postgres. A Node process on the JS Ventures computer polls the queue and forwards the request to the pharmacy. Customers pay the pharmacy in cash. No checkout UI or static website is served here.
 
-## Try it without an account
+**Planned origin** https://alaliacare-gateway.jsventures.me
 
-Use Node 24. From the repository root run:
+[Copy the integration prompt into Lovable](LOVABLE.md).
 
-    npm ci
-    npm test
-    npm start
+## Local simulation on Node 24
 
-Open http://127.0.0.1:4317 and add an item. Pick an area or collection and queue a demo request. In a second terminal in the same folder run:
+Run npm ci, then npm test. Start npm start in terminal one. Run npm run sample in terminal two, then npm run relay. The worker prints a simulated message. Use npm run relay -- --once to process at most one job. No WhatsApp account, hosted database or .env required. The local gateway uses a separate demo-only PGlite database and generated secrets under .local. Local URL is http://127.0.0.1:4317. The simulator never forwards live data.
 
-    npm run relay
+## Routes
 
-The message appears in that terminal. Stop either command with Ctrl+C. For one poll use `npm run relay -- --once`. To test offline behaviour, stop only the relay, place a demo request, and restart the relay. Demo uses fictional contact information, persists its database in .local and never connects to WhatsApp. The computer must be on and connected for real-time forwarding.
+| Method | Path | Credentials | Purpose |
+|---|---|---|---|
+| GET | /api/health | Public | Process liveness only. Does not confirm database or WhatsApp access. |
+| GET | /api/orders | STOREFRONT_TOKEN | Mode, siteKey, areas, product names, SKU paths, prices in fils and checkout eligibility |
+| POST | /api/orders | STOREFRONT_TOKEN | Validated order. Returns HTTP 202 with reference and mode. See LOVABLE.md for the contract. |
+| POST | /api/relay | RELAY_TOKEN | Private worker operations claim, begin, ack and review |
 
-## Boundaries
+Use a Bearer token over HTTPS. No browser CORS access is needed. Never give the storefront the worker token or database URL. No endpoint accepts arbitrary messages or recipient numbers. Failures include 400 validation, 401 wrong token, 403 verification, 409 mode/price/ID conflicts, 415 media type and 503 unavailable.
 
-- The storefront is a snapshot of 631 products. Images load from third parties. Verify catalogue rights, prices, availability and images before launch. There is no inventory sync. The 46 enquiry-only products cannot enter checkout.
-- Demo baskets can contain any cart-enabled product. Live checkout starts with no approved items. Review each product for merchant and messaging eligibility before allowing its exact catalogue path. Exclude regulated goods, healthcare items, prescriptions and any basket revealing sensitive health information. The product list is not a regulatory classification.
-- Baileys is an unofficial linked-device client. Automated use may put the account at risk. Review the current WhatsApp Business policy, merchant authorisation, customer consent, privacy, data location, retention and messaging terms before processing real orders. Keep demo mode if approval or eligibility is uncertain. No bulk outreach. The user and recipient cannot be selected by website visitors.
-- Live requests include first name, UAE mobile, delivery area or pickup, item names, quantities and amount. No notes, precise address, prescription, card details or uploads. The pharmacy collects the exact address directly. The website receipt means queued, never accepted, paid or delivered.
+## Hosted demo setup (not deployed)
 
-## Hosted queue (optional)
+1. Run schema.sql once as administrator in private PostgreSQL or Supabase. Keep jsv_private out of exposed schemas. Grant the runtime role only USAGE on this schema plus SELECT, INSERT, UPDATE and DELETE on its requests table. Schedule cleanup.sql with pg_cron if available.
+2. Import this repository root as a Vercel Other project with Node 24, no frontend build or output directory override. Assign alaliacare-gateway.jsventures.me and configure the DNS record supplied by the host. Permit authenticated server-to-server requests to the API. Use separate credentials for each environment.
+3. Set the gateway's server environment variables DATABASE_URL (TLS pooler), MODE=demo, ORDER_KEY, RELAY_TOKEN and STOREFRONT_TOKEN. Generate three distinct 64-character hex secrets using openssl rand -hex 32 three times. If required set DB_CA to the CA PEM. Keep ORDER_KEY stable while jobs are pending. Never expose it to the worker or website.
+4. Set STOREFRONT_TOKEN in the Lovable server function only. Verify the health route and authenticated GET before enabling gateway demo mode. The static price list in lib/prices.json is a snapshot for server validation, not an inventory feed. Review prices and eligibility before launch.
+5. On the relay computer copy .env.example to .env and set RELAY_TOKEN. Keep MODE=demo to test. Run npm run relay. The computer must be online to forward requests. npm start is only the local simulator.
 
-1. Run schema.sql once in a private Postgres/Supabase database as an administrator. Leave jsv_private out of exposed schemas. Grant a dedicated runtime role USAGE on that schema and SELECT, INSERT, UPDATE, DELETE on jsv_private.requests only. Use TLS and a pooler appropriate for serverless functions. Optional cleanup.sql is for pg_cron.
-2. Import the repository root into Vercel as Other, with static public output and Node 24 functions. Keep the deployment private until approved. The API needs DATABASE_URL (runtime role), ORDER_KEY (64 random hex characters), RELAY_TOKEN (a separate random secret at least 32 characters), and MODE=demo. Generate each secret independently with `openssl rand -hex 32`. If needed set DB_CA to the database certificate authority PEM. Never put secrets in public/ or browser settings.
-3. For the remote simulator set MODE=demo, RELAY_URL=https://your-host and RELAY_TOKEN in a local .env. The relay only needs HTTPS access to /api/orders. Do not give it database credentials. Use the remote storefront for this test. npm start always uses its own local demo database.
-4. After approval only, configure the server with MODE=live, PHARMACY_APPROVED=yes, APPROVED_PRODUCTS (comma-separated catalogue paths including trailing slashes, no spaces), SHOP_HOST (domain only), TURNSTILE_SITE_KEY and TURNSTILE_SECRET. Configure Cloudflare Turnstile for that hostname. Add edge rate limits and scheduled cleanup before accepting real traffic. Keep preview and production databases and keys separate. Confirm a privacy notice and customer support process. Never expose a production queue to untrusted previews.
-5. On the relay computer run `npm ci --prefix relay` to install the separate adapter. Verify native SQLite support with `cd relay && node check.js`. From the repository root configure .env from .env.example. Set the actual authorised JS Ventures linked number, digits only, for JSV_FROM. The pharmacy number is pinned. Set MODE=live, PHARMACY_APPROVED=yes and PROVIDER=baileys only when ready to send. Start npm run relay and pair the correct account using WhatsApp Linked Devices. Protect the QR code and ~/.jsv-alalia on an encrypted disk. Never share or commit them. Run only one worker per linked session. Revoke the linked device to stop access. A future provider can implement the same send(text) interface in relay/run.js.
+## Live deployment gates
 
-## Operations
+Obtain pharmacy authorisation and verify product eligibility, platform terms, data protection, retention and consent before activation. Baileys is unofficial and automated use risks restrictions. Exclude regulated products, medicines, healthcare items and any sensitive health data. The gateway's 631-item price snapshot includes 46 enquiry-only products. Live forwarding additionally requires an explicit allowlist of reviewed items. Do not enable live processing unless permitted.
 
-The API validates SKUs, quantities, consent and server prices. AES-256-GCM encrypts queued contents. Keep ORDER_KEY stable until pending requests are resolved. POST retries with the same request ID and payload return the same reference. A fresh checkout after a reload may create another request.
+Set the server to MODE=live, PHARMACY_APPROVED=yes and APPROVED_PRODUCTS (comma-separated approved SKU paths, exact trailing slashes, no extra spaces). Set SHOP_HOST to the actual Lovable storefront hostname, not the gateway. Configure TURNSTILE_SITE_KEY and TURNSTILE_SECRET for that hostname and the order action. Add edge rate limits, monitoring, scheduled cleanup and a customer-facing privacy notice.
 
-A claimed job can be reclaimed after 90 seconds if sending never started. An uncertain send is quarantined rather than automatically replayed. Inspect state and reference only in the private database:
+On the worker computer use npm ci --prefix relay and node relay/check.js. Only when ready to send, configure .env with MODE=live, PROVIDER=baileys, PHARMACY_APPROVED=yes and JSV_FROM set to the authorised linked number in international digits. The pharmacy number is pinned. Start npm run relay and pair through WhatsApp Linked Devices. Keep QR codes and ~/.jsv-alalia private on encrypted storage. Run only one worker per session. Unlink the device to revoke access.
+
+## Recovery
+
+Identical request IDs and bodies reuse their reference. New IDs can create new orders. After 90 seconds an abandoned claim can be reclaimed. An uncertain send goes to review after two minutes or on send failure. Acknowledgement means submitted, not delivered.
+
+Inspect references without viewing customer details:
 
     SELECT ref, state, created_at FROM jsv_private.requests
     WHERE store='al-alia-care' AND mode='live' ORDER BY created_at DESC;
 
-For review, check the exact reference in the authorised sender's conversation. Only after confirming no message was sent may an operator change that specific review row to queued, clearing lease and deadline. If sent, set submitted and erase payload. A submitted message is not proof of delivery. Polls expire pending data after 24 hours and delete records after seven days. Schedule cleanup even while offline. WhatsApp copies, third-party logs and backups have separate retention policies.
-
-No live account, database, deployment, or authorisation is bundled.
+For review rows, check the exact reference in the linked conversation. Only if confirmed unsent should an operator requeue that individual row and clear its lease and deadline. If sent, mark submitted and remove the payload. AES-256-GCM protects queued contents. On acknowledgement the payload is erased. Polls expire pending data older than 24 hours and delete records after seven days. Schedule cleanup independently for offline periods. WhatsApp copies and backups have separate retention policies.

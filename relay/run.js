@@ -4,9 +4,10 @@ import { processOne } from "./worker.js";
 const env = process.env,
   mode = env.MODE || "demo";
 if (!["demo", "live"].includes(mode)) throw Error("Bad mode");
-const url = new URL("/api/orders", env.RELAY_URL || "http://127.0.0.1:4317");
+const url = new URL("/api/relay", env.RELAY_URL || "http://127.0.0.1:4317");
 const local = url.origin === "http://127.0.0.1:4317";
-if (!local && url.protocol !== "https:") throw Error("HTTPS required");
+if (!local && url.origin !== "https://alaliacare-gateway.jsventures.me")
+  throw Error("Unexpected gateway origin");
 const token = local ? readFileSync(".local/token", "utf8") : env.RELAY_TOKEN;
 if (!token || token.length < 32) throw Error("Missing worker credentials");
 const call = async (op, data = {}) => {

@@ -9,14 +9,14 @@
     "start": "node --env-file-if-exists=.env scripts/dev.js",
     "relay": "node --env-file-if-exists=.env relay/run.js",
     "test": "node --test test/*.test.js",
-    "db:setup": "node --env-file-if-exists=.env scripts/setup.js"
+    "db:setup": "node --env-file-if-exists=.env scripts/setup.js",
+    "sample": "node scripts/sample.js"
   },
   "dependencies": {
     "pg": "8.23.1"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.3",
-    "jsdom": "31.3.0",
     "prettier": "3.10.3"
   }
 }
