@@ -1,0 +1,9 @@
+node_modules/
+.env*
+!.env.example
+.vercel/
+.auth/
+*.log
+*.db
+.local/
+.DS_Store
